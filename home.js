@@ -142,6 +142,7 @@
   var scrollQueued = false;
 
   function updateHeader() {
+    if (!header) return;
     header.classList.toggle('is-scrolled', window.scrollY > 24);
     scrollQueued = false;
   }
@@ -190,39 +191,41 @@
     }
   }
 
-  menuToggle.addEventListener('click', openMenu);
+  if (menu && menuToggle) {
+    menuToggle.addEventListener('click', openMenu);
 
-  menu.querySelectorAll('[data-close-menu]').forEach(function (element) {
-    element.addEventListener('click', closeMenu);
-  });
+    menu.querySelectorAll('[data-close-menu]').forEach(function (element) {
+      element.addEventListener('click', closeMenu);
+    });
 
-  menu.querySelectorAll('a[href^="#"]').forEach(function (link) {
-    link.addEventListener('click', closeMenu);
-  });
+    menu.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
 
-  document.addEventListener('keydown', function (event) {
-    if (menu.hidden) return;
+    document.addEventListener('keydown', function (event) {
+      if (menu.hidden) return;
 
-    if (event.key === 'Escape') {
-      closeMenu();
-      return;
-    }
+      if (event.key === 'Escape') {
+        closeMenu();
+        return;
+      }
 
-    if (event.key !== 'Tab') return;
+      if (event.key !== 'Tab') return;
 
-    var focusable = menu.querySelectorAll('a[href], button:not([disabled])');
-    if (!focusable.length) return;
-    var first = focusable[0];
-    var last = focusable[focusable.length - 1];
+      var focusable = menu.querySelectorAll('a[href], button:not([disabled])');
+      if (!focusable.length) return;
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
 
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
-  });
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+  }
 
   var revealItems = document.querySelectorAll('[data-reveal]');
 
@@ -244,6 +247,12 @@
       item.classList.add('is-visible');
     });
   }
+
+  window.setTimeout(function () {
+    revealItems.forEach(function (item) {
+      item.classList.add('is-visible');
+    });
+  }, 3200);
 
   var navLinks = document.querySelectorAll('.nav-link');
   var sections = [];
