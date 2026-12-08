@@ -70,7 +70,7 @@
     themeButtons.forEach(function (button) {
       button.setAttribute('aria-busy', 'true');
     });
-    window.setTimeout(finishThemeTransition, 3400);
+    window.setTimeout(finishThemeTransition, 1000);
 
     try {
       var transition = document.startViewTransition(function () {
@@ -94,7 +94,7 @@
                 ]
               },
             {
-              duration: 3000,
+              duration: 600,
               easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
               pseudoElement: expanding
                 ? '::view-transition-new(root)'
@@ -219,28 +219,28 @@
   var items = [
     { id: 'samosa', cat: 'appetizers', name: 'Samosa', price: 6, desc: 'Crispy, golden pastry stuffed with a spiced potato and pea filling, served with tangy chutneys.', image: 'samosa.jpg' },
     { id: 'vegetable-pakora', cat: 'appetizers', name: 'Vegetable Pakora', price: 17, desc: 'Crunchy, deep-fried fritters made with assorted vegetables coated in a spiced gram flour batter.', image: 'pakora.jpg' },
-    { id: 'chicken-65', cat: 'appetizers', name: 'Chicken 65', price: 19, desc: 'A fiery South Indian fried chicken dish, marinated in bold spices, curry leaves and yogurt, delivering a crispy and flavourful bite.', image: 'gallery-2.jpg' },
+    { id: 'chicken-65', cat: 'appetizers', name: 'Chicken 65', price: 19, desc: 'A fiery South Indian fried chicken dish, marinated in bold spices, curry leaves and yogurt, delivering a crispy and flavourful bite.', image: 'official-chicken-65.jpg' },
     { id: 'onion-bhaji', cat: 'appetizers', name: 'Onion Bhaji', price: 10, desc: 'Crunchy, deep-fried fresh onion coated in a spiced gram flour batter.', image: 'pakora.jpg' },
     { id: 'chilli-paneer', cat: 'appetizers', name: 'Chilli Paneer', price: 19, desc: 'Crisp batter-fried paneer tossed in a slightly sweet, spicy, hot and tangy chilli sauce.', image: 'paneer-tikka.jpg' },
     { id: 'fish-pakoda', cat: 'appetizers', name: 'Fish Pakoda', price: 18, desc: 'Crispy spiced fish fritters served with tartar sauce.', image: 'fish-tikka.jpg' },
 
-    { id: 'tandoori-chicken', cat: 'tandoor', name: 'Tandoori Chicken', price: 18, desc: 'Juicy, bone-in chicken marinated in yogurt and spices, roasted in a tandoor for a smoky, charred flavour.', image: 'dish-tandoori.jpg', options: [{ label: 'Half (4 pcs)', price: 18 }, { label: 'Full (6 pcs)', price: 24 }] },
-    { id: 'chicken-tikka', cat: 'tandoor', name: 'Chicken Tikka', price: 19.99, desc: 'Boneless chicken chunks marinated in spiced yogurt, grilled to perfection and served with mint chutney.', image: 'gallery-2.jpg' },
-    { id: 'malai-chicken-tikka', cat: 'tandoor', name: 'Malai Chicken Tikka', price: 19.99, desc: 'Creamy, mildly spiced chicken kebabs marinated with cheese, yogurt and cardamom.', image: 'gallery-2.jpg' },
-    { id: 'chicken-hara-bhara', cat: 'tandoor', name: 'Chicken Hara Bhara', price: 19.99, desc: 'Chicken marinated with fresh herbs, spinach and coriander, giving it a vibrant green colour and refreshing taste.', image: 'gallery-2.jpg' },
+    { id: 'tandoori-chicken', cat: 'tandoor', name: 'Tandoori Chicken', price: 18, desc: 'Juicy, bone-in chicken marinated in yogurt and spices, roasted in a tandoor for a smoky, charred flavour.', image: 'official-tandoori-chicken.jpg', options: [{ label: 'Half (4 pcs)', price: 18 }, { label: 'Full (6 pcs)', price: 24 }] },
+    { id: 'chicken-tikka', cat: 'tandoor', name: 'Chicken Tikka', price: 19.99, desc: 'Boneless chicken chunks marinated in spiced yogurt, grilled to perfection and served with mint chutney.', image: 'official-chicken-tikka.jpg' },
+    { id: 'malai-chicken-tikka', cat: 'tandoor', name: 'Malai Chicken Tikka', price: 19.99, desc: 'Creamy, mildly spiced chicken kebabs marinated with cheese, yogurt and cardamom.', image: 'official-chicken-tikka.jpg' },
+    { id: 'chicken-hara-bhara', cat: 'tandoor', name: 'Chicken Hara Bhara', price: 19.99, desc: 'Chicken marinated with fresh herbs, spinach and coriander, giving it a vibrant green colour and refreshing taste.', image: 'official-chicken-65-alt.jpg' },
     { id: 'lamb-sheek-kebab', cat: 'tandoor', name: 'Lamb Sheek Kebab', price: 20.99, desc: 'Lamb mixed with aromatic spices, skewered and grilled for a smoky, juicy bite.', image: 'seekh-kebab.jpg' },
     { id: 'tandoori-lamb-chop', cat: 'tandoor', name: 'Tandoori Lamb Chop', price: 33, desc: 'Succulent lamb chops marinated with bold Indian spices, slow-cooked in a tandoor for a smoky, tender bite.', image: 'lamb-chops.jpg' },
     { id: 'paneer-tikka', cat: 'tandoor', name: 'Paneer Tikka', price: 19, desc: 'Soft paneer cubes marinated in spiced yogurt, charred in a tandoor and served with chutney.', image: 'paneer-tikka.jpg' },
     { id: 'paneer-malai-tikka', cat: 'tandoor', name: 'Paneer Malai Tikka', price: 19, desc: 'Creamy and mildly spiced paneer kebabs infused with yogurt and cashew paste for a delicate, rich flavour.', image: 'paneer-tikka.jpg' },
-    { id: 'soya-chaap', cat: 'tandoor', name: 'Soya Chaap', price: 18, desc: 'Protein-rich soya chaap marinated in traditional tandoori spices, grilled to smoky perfection.', image: 'seekh-kebab.jpg', options: [{ label: 'Malai', price: 18 }, { label: 'Achari', price: 18 }, { label: 'Roasted', price: 18 }] },
+    { id: 'soya-chaap', cat: 'tandoor', name: 'Soya Chaap', price: 18, desc: 'Protein-rich soya chaap marinated in traditional tandoori spices, grilled to smoky perfection.', image: 'paneer-tikka.jpg', options: [{ label: 'Malai', price: 18 }, { label: 'Achari', price: 18 }, { label: 'Roasted', price: 18 }] },
     { id: 'gilafi-seekh-kebab', cat: 'tandoor', name: 'Gilafi Seekh Kebab', price: 19.99, desc: 'Chicken mince with ginger, garlic, chopped bell pepper and cardamom flavour.', image: 'seekh-kebab.jpg' },
 
     { id: 'butter-chicken', cat: 'chicken', name: 'Butter Chicken', price: 19.99, desc: 'Tender tandoori chicken simmered in a rich, creamy tomato-butter sauce with a perfect balance of spices.', image: 'dish-butter-chicken.jpg' },
     { id: 'chicken-rara', cat: 'chicken', name: 'Chicken Rara', price: 19.99, desc: 'Hearty North Indian dish with succulent chicken cooked in a thick, spiced gravy with minced chicken for extra depth.', image: 'chicken-curry.jpg' },
-    { id: 'chicken-salan', cat: 'chicken', name: 'Chicken Salan', price: 19.99, desc: 'Flavourful Hyderabadi-style chicken curry with a tangy, nutty gravy made with tamarind, coconut and peanuts.', image: 'chicken-curry-alt.jpg' },
+    { id: 'chicken-salan', cat: 'chicken', name: 'Chicken Salan', price: 19.99, desc: 'Flavourful Hyderabadi-style chicken curry with a tangy, nutty gravy made with tamarind, coconut and peanuts.', image: 'official-curry.jpg' },
     { id: 'chicken-korma', cat: 'chicken', name: 'Chicken Korma', price: 19.99, desc: 'Royal Mughlai dish with chicken slow-cooked in a creamy, fragrant sauce made of cashews, yogurt and aromatic spices.', image: 'korma.jpg' },
-    { id: 'murg-musallam', cat: 'chicken', name: 'Murg Musallam', price: 24, desc: 'Half chicken marinated in a rich blend of yogurt, nuts and saffron, then slow-cooked to perfection.', image: 'dish-tandoori.jpg' },
-    { id: 'chicken-tikka-masala', cat: 'chicken', name: 'Chicken Tikka Masala', price: 19.99, desc: 'Boneless chicken cooked and simmered in a rich, creamy tomato-based sauce flavoured with garam masala.', image: 'chicken-curry.jpg' },
+    { id: 'murg-musallam', cat: 'chicken', name: 'Murg Musallam', price: 24, desc: 'Half chicken marinated in a rich blend of yogurt, nuts and saffron, then slow-cooked to perfection.', image: 'official-tandoori-platter.jpg' },
+    { id: 'chicken-tikka-masala', cat: 'chicken', name: 'Chicken Tikka Masala', price: 19.99, desc: 'Boneless chicken cooked and simmered in a rich, creamy tomato-based sauce flavoured with garam masala.', image: 'official-butter-chicken.jpg' },
 
     { id: 'peshawari-lamb-chop-masala', cat: 'lamb', name: 'Peshawari Lamb Chop Masala', price: 26, desc: 'Smoky tandoori lamb chops slow-cooked in a robust, spiced tomato-based masala with a hint of cream.', image: 'lamb-masala.jpg' },
     { id: 'nalli-nihari', cat: 'lamb', name: 'Nalli Nihari', price: 26, desc: 'A slow-cooked mutton stew with bone marrow, infused with aromatic spices, creating a rich and deeply flavourful dish.', image: 'lamb-masala.jpg' },
@@ -249,12 +249,12 @@
     { id: 'lamb-saag', cat: 'lamb', name: 'Lamb Saag', price: 21.99, desc: 'Lamb simmered in a vibrant spinach sauce infused with ginger, garlic, onions and warm spices.', image: 'palak-paneer.jpg' },
     { id: 'crispy-ginger-lamb', cat: 'lamb', name: 'Crispy Ginger Lamb with Brown Rice', price: 26, desc: 'Tender slices of lamb sautéed with fresh ginger, onion, garlic and bell peppers, tossed in a sweet and tangy spiced sauce.', image: 'lamb-masala.jpg' },
     { id: 'lamb-tikka-masala', cat: 'lamb', name: 'Lamb Tikka Masala', price: 22.99, desc: 'Lamb cooked with bell pepper and Indian spices.', image: 'lamb-masala.jpg' },
-    { id: 'sikandari-raan', cat: 'lamb', name: 'Sikandari Raan', price: 90.99, desc: 'A historical dish from India featuring a tender lamb leg marinated in a blend of spices and slow-cooked to perfection. Please order one day earlier.', image: 'lamb-chops.jpg' },
+    { id: 'sikandari-raan', cat: 'lamb', name: 'Sikandari Raan', price: 90.99, desc: 'A historical dish from India inspired by Alexander the Great’s visit — a tender lamb leg marinated in a blend of spices and slow-cooked to perfection. Please order one day earlier.', image: 'lamb-chops.jpg' },
 
     { id: 'dal-bukhara', cat: 'vegetables', name: 'Dal Bukhara', price: 18, desc: 'Slow-cooked black lentils simmered overnight in a rich, buttery tomato gravy for a velvety texture and deep flavour.', image: 'dal-makhani.jpg' },
-    { id: 'barwan-mirch-ka-salan', cat: 'vegetables', name: 'Barwan Mirch Ka Salan', price: 19, desc: 'Stuffed peppers cooked in a tangy, nutty Hyderabadi-style curry with peanuts, sesame and tamarind.', image: 'veg-thali.jpg' },
-    { id: 'jackfruit-salan', cat: 'vegetables', name: 'Jackfruit Salan', price: 20, desc: 'Tender jackfruit chunks cooked in a spicy, tangy gravy with tamarind, coconut and aromatic spices.', image: 'veg-thali.jpg' },
-    { id: 'bhindi-do-pyaza', cat: 'vegetables', name: 'Bhindi Do Pyaza', price: 18, desc: 'Stir-fried okra with caramelised onions, tomatoes and whole spices, creating a flavourful and slightly crispy texture.', image: 'veg-thali.jpg' },
+    { id: 'barwan-mirch-ka-salan', cat: 'vegetables', name: 'Barwan Mirch Ka Salan', price: 19, desc: 'Stuffed peppers cooked in a tangy, nutty Hyderabadi-style curry with peanuts, sesame and tamarind.', image: 'official-curry.jpg' },
+    { id: 'jackfruit-salan', cat: 'vegetables', name: 'Jackfruit Salan', price: 20, desc: 'Tender jackfruit chunks cooked in a spicy, tangy gravy with tamarind, coconut and aromatic spices.', image: 'official-curry.jpg' },
+    { id: 'bhindi-do-pyaza', cat: 'vegetables', name: 'Bhindi Do Pyaza', price: 18, desc: 'Stir-fried okra with caramelised onions, tomatoes and whole spices, creating a flavourful and slightly crispy texture.', image: 'official-okra.jpg' },
     { id: 'tawa-sabzi', cat: 'vegetables', name: 'Tawa Sabzi', price: 18, desc: 'A medley of seasonal vegetables tossed in aromatic spices and cooked on a flat griddle for a smoky, rich flavour.', image: 'veg-thali.jpg' },
     { id: 'aloo-gobi', cat: 'vegetables', name: 'Aloo Gobi', price: 18, desc: 'A classic North Indian dish with potatoes and cauliflower stir-fried with turmeric, cumin and garam masala.', image: 'veg-thali.jpg' },
 
@@ -266,37 +266,37 @@
 
     { id: 'chicken-biryani', cat: 'biryani', name: 'Chicken Biryani', price: 21.99, desc: 'Fragrant basmati rice layered with tender, spiced chicken, caramelised onions and aromatic whole spices, slow-cooked to perfection.', image: 'dish-biryani.jpg' },
     { id: 'mutton-biryani', cat: 'biryani', name: 'Mutton Biryani', price: 22.99, desc: 'Juicy, slow-cooked mutton infused with saffron, yogurt and rich spices, layered with fragrant basmati rice and sealed for deep flavour.', image: 'dish-biryani.jpg' },
-    { id: 'jackfruit-biryani', cat: 'biryani', name: 'Jackfruit Biryani', price: 20.99, desc: 'A vegetarian delight with tender jackfruit pieces marinated in spices, layered with aromatic basmati rice and cooked dum-style.', image: 'dish-biryani.jpg' },
-    { id: 'prawns-biryani', cat: 'biryani', name: 'Prawns Biryani', price: 23.99, desc: 'Succulent prawns cooked in a spiced, fragrant gravy, layered with saffron-infused rice and slow-cooked for a burst of coastal flavours.', image: 'prawn-curry.jpg' },
-    { id: 'steamed-rice', cat: 'biryani', name: 'Steamed Rice', price: 6, desc: 'Long grain basmati steamed to perfection.', image: 'dish-biryani.jpg' },
-    { id: 'brown-rice', cat: 'biryani', name: 'Brown Rice', price: 10, desc: 'Whole grain brown rice, steamed and served plain.', image: 'dish-biryani.jpg' },
+    { id: 'jackfruit-biryani', cat: 'biryani', name: 'Jackfruit Biryani', price: 20.99, desc: 'A vegetarian delight with tender jackfruit pieces marinated in spices, layered with aromatic basmati rice and cooked dum-style.', image: 'official-biryani-alt.jpg' },
+    { id: 'prawns-biryani', cat: 'biryani', name: 'Prawns Biryani', price: 23.99, desc: 'Succulent prawns cooked in a spiced, fragrant gravy, layered with saffron-infused rice and slow-cooked for a burst of coastal flavours.', image: 'official-biryani.jpg' },
+    { id: 'steamed-rice', cat: 'biryani', name: 'Steamed Rice', price: 6, desc: 'Long grain basmati steamed to perfection.', image: 'steamed-rice.jpg' },
+    { id: 'brown-rice', cat: 'biryani', name: 'Brown Rice', price: 10, desc: '', image: 'brown-rice.jpg' },
 
-    { id: 'spinach-naan-cheese', cat: 'bread', name: 'Spinach Naan Cheese', price: 7, desc: 'Stuffed with melted cheese and spiced with green chillies, offering a deliciously spicy and cheesy bite.', image: 'naan.jpg' },
+    { id: 'spinach-naan-cheese', cat: 'bread', name: 'Spinach Naan Cheese', price: 7, desc: 'Stuffed with melted cheese and spiced with green chillies, offering a deliciously spicy and cheesy bite.', image: 'official-naan.jpg' },
     { id: 'pudina-naan', cat: 'bread', name: 'Pudina Naan', price: 4, desc: 'Soft naan infused with fresh mint, adding a refreshing and fragrant twist.', image: 'naan.jpg' },
     { id: 'tandoori-roti', cat: 'bread', name: 'Tandoori Roti', price: 3, desc: 'Whole wheat unleavened flatbread cooked in a tandoor, slightly crisp and earthy in flavour.', image: 'naan.jpg' },
-    { id: 'triangle-butter-paratha', cat: 'bread', name: 'Triangle Butter Paratha (2 pcs)', price: 10, desc: 'A multi-layered, crispy and buttery paratha folded into a triangle for extra flakiness and rich texture.', image: 'dish-paratha.jpg' },
-    { id: 'butter-naan', cat: 'bread', name: 'Butter Naan', price: 4, desc: 'Freshly baked naan brushed with butter.', image: 'gallery-3.jpg' },
-    { id: 'lachha-paratha', cat: 'bread', name: 'Lachha Paratha', price: 4, desc: 'Multi-layered, crisp and buttery flatbread, folded for extra flakiness.', image: 'dish-paratha.jpg' },
-    { id: 'chilli-lachha-paratha', cat: 'bread', name: 'Chilli Lachha Paratha', price: 4, desc: 'Flaky lachha paratha with a touch of green chilli.', image: 'dish-paratha.jpg' },
-    { id: 'naan', cat: 'bread', name: 'Naan', price: 3, desc: 'Soft, hand-stretched naan baked in the clay tandoor.', image: 'gallery-3.jpg' },
-    { id: 'garlic-naan', cat: 'bread', name: 'Garlic Naan', price: 4, desc: 'Naan topped with fresh garlic and coriander.', image: 'naan.jpg' },
-    { id: 'tandoori-butter-roti', cat: 'bread', name: 'Tandoori Butter Roti', price: 3.5, desc: 'Whole wheat roti baked in the tandoor and finished with butter.', image: 'naan.jpg' },
+    { id: 'triangle-butter-paratha', cat: 'bread', name: 'Triangle Butter Paratha (2 pcs)', price: 10, desc: 'A multi-layered, crispy and buttery paratha folded into a triangle for extra flakiness and rich texture.', image: 'official-paratha.jpg' },
+    { id: 'butter-naan', cat: 'bread', name: 'Butter Naan', price: 4, desc: '', image: 'official-naan.jpg' },
+    { id: 'lachha-paratha', cat: 'bread', name: 'Lachha Paratha', price: 4, desc: '', image: 'official-paratha.jpg' },
+    { id: 'chilli-lachha-paratha', cat: 'bread', name: 'Chilli Lachha Paratha', price: 4, desc: '', image: 'official-paratha.jpg' },
+    { id: 'naan', cat: 'bread', name: 'Naan', price: 3, desc: '', image: 'official-naan.jpg' },
+    { id: 'garlic-naan', cat: 'bread', name: 'Garlic Naan', price: 4, desc: '', image: 'official-naan.jpg' },
+    { id: 'tandoori-butter-roti', cat: 'bread', name: 'Tandoori Butter Roti', price: 3.5, desc: '', image: 'naan.jpg' },
 
     { id: 'grilled-salmon', cat: 'seafood', name: 'Grilled Salmon with Lemon (6oz) Butter Sauce', price: 26, desc: 'Grilled salmon with lemon butter sauce, served with brown rice.', image: 'grilled-salmon.jpg' },
-    { id: 'malvani-fish-curry', cat: 'seafood', name: 'Malvani Fish Curry', price: 28, desc: 'Coastal fish curry served with brown rice.', image: 'prawn-curry.jpg', options: [{ label: 'Halibut', price: 28 }, { label: 'Basa', price: 19 }] },
+    { id: 'malvani-fish-curry', cat: 'seafood', name: 'Malvani Fish Curry', price: 28, desc: 'Coastal fish curry served with brown rice.', image: 'official-curry.jpg', options: [{ label: 'Halibut', price: 28 }, { label: 'Basa', price: 19 }] },
     { id: 'fish-tikka', cat: 'seafood', name: 'Fish Tikka', price: 18, desc: 'Basa fish marinated in Indian spices and cooked in the clay oven.', image: 'fish-tikka.jpg' },
-    { id: 'jumbo-crispy-prawn', cat: 'seafood', name: 'Jumbo Crispy Prawn (8 pcs)', price: 26, desc: 'Large prawns coated in a spiced batter, deep-fried until golden and crispy, served with a zesty dip.', image: 'prawn-curry.jpg' },
+    { id: 'jumbo-crispy-prawn', cat: 'seafood', name: 'Jumbo Crispy Prawn (8 pcs)', price: 26, desc: 'Large prawns coated in a spiced batter, deep-fried until golden and crispy, served with a zesty dip.', image: 'prawn-fry.jpg' },
     { id: 'prawns-coconut-curry', cat: 'seafood', name: 'Prawns Coconut Curry', price: 24, desc: 'Goan-style prawn curry with coconut milk, made with king prawns.', image: 'prawn-curry.jpg' },
 
-    { id: 'gulab-jamun', cat: 'desserts', name: 'Gulab Jamun with Ice Cream', price: 10, desc: 'Classic Indian milk dumplings in warm sugar syrup, served with ice cream.', image: 'gulab-jamun.jpg' },
-    { id: 'rasmalai', cat: 'desserts', name: 'Rasmalai', price: 6, desc: 'Soft milk dumplings in sweet, creamy milk.', image: 'rasmalai.jpg' },
-    { id: 'gajar-halwa', cat: 'desserts', name: 'Gajar ka Halwa', price: 8, desc: 'Traditional warm carrot dessert.', image: 'gajar-halwa.jpg' },
-    { id: 'chocolate-brownie', cat: 'desserts', name: 'Chocolate Brownie', price: 10, desc: 'A rich chocolate brownie to finish the meal.', image: 'brownie.jpg' },
+    { id: 'gulab-jamun', cat: 'desserts', name: 'Gulab Jamun with Ice Cream', price: 10, desc: '', image: 'gulab-jamun.jpg' },
+    { id: 'rasmalai', cat: 'desserts', name: 'Rasmalai', price: 6, desc: '', image: 'rasmalai.jpg' },
+    { id: 'gajar-halwa', cat: 'desserts', name: 'Gajar ka Halwa', price: 8, desc: '', image: 'gajar-halwa.jpg' },
+    { id: 'chocolate-brownie', cat: 'desserts', name: 'Chocolate Brownie', price: 10, desc: '', image: 'brownie.jpg' },
 
-    { id: 'lunch-veg-thali', cat: 'lunch', name: 'Lunch Veg Thali', price: 19, desc: 'Three chef special curries, vegetable pakora, raita, pulao rice, onion salad, naan and dessert.', image: 'thali.jpg' },
+    { id: 'lunch-veg-thali', cat: 'lunch', name: 'Lunch Veg Thali', price: 19, desc: 'Three chef special curries, vegetable pakora, raita, pulao rice, onion salad, naan and dessert.', image: 'veg-thali.jpg' },
     { id: 'lunch-non-veg-thali', cat: 'lunch', name: 'Lunch Non Veg Thali', price: 20, desc: 'Two chef special curries, two pieces of tandoori chicken, onion salad, raita, papad, pulao rice, naan and dessert.', image: 'thali.jpg' },
-    { id: 'mahabali-veg-thali', cat: 'lunch', name: 'Mahabali Special Veg Thali', price: 22, desc: 'Three Mahabali special curries, one signature dish, vegetable pakora, naan, rice and dessert.', image: 'thali.jpg' },
-    { id: 'mahabali-non-veg-thali', cat: 'lunch', name: 'Mahabali Special Non Veg Thali', price: 23, desc: 'Three Mahabali special curries, one signature dish, two pieces of tandoori chicken, naan, rice and dessert.', image: 'thali.jpg' },
+    { id: 'mahabali-veg-thali', cat: 'lunch', name: 'Mahabali Special Veg Thali', price: 22, desc: 'Three Mahabali special curries, one signature dish, vegetable pakora, naan, rice and dessert.', image: 'official-thali.jpg' },
+    { id: 'mahabali-non-veg-thali', cat: 'lunch', name: 'Mahabali Special Non Veg Thali', price: 23, desc: 'Three Mahabali special curries, one signature dish, two pieces of tandoori chicken, naan, rice and dessert.', image: 'official-thali-alt.jpg' },
     { id: 'tawa-aloo-paratha', cat: 'lunch', name: 'Tawa Aloo Paratha', price: 16, desc: 'A combination of two parathas served with curd and butter.', image: 'dish-paratha.jpg' }
   ];
 
@@ -304,6 +304,11 @@
 
   var menuSections = document.getElementById('menu-sections');
   var categoryNav = document.getElementById('category-nav');
+  var searchInput = document.getElementById('menu-search');
+  var searchStatus = document.querySelector('[data-search-status]');
+  var searchClear = document.querySelector('[data-clear-search]');
+  var serviceNote = document.querySelector('[data-service-note]');
+  var searchQuery = '';
   var cartDrawer = document.getElementById('cart-drawer');
   var cartBody = document.getElementById('cart-body');
   var cartFoot = document.getElementById('cart-foot');
@@ -397,6 +402,23 @@
     return 'assets/images/' + item.image;
   }
 
+  function matchesSearch(item, category) {
+    if (!searchQuery) return true;
+    var haystack = (item.name + ' ' + item.desc + ' ' + category.name).toLowerCase();
+    return haystack.indexOf(searchQuery.toLowerCase()) !== -1;
+  }
+
+  function updateSearchStatus(count) {
+    if (!searchStatus) return;
+    if (!searchQuery) {
+      searchStatus.textContent = '';
+      if (searchClear) searchClear.hidden = true;
+      return;
+    }
+    searchStatus.textContent = count + (count === 1 ? ' dish' : ' dishes') + ' matching “' + searchQuery + '”';
+    if (searchClear) searchClear.hidden = false;
+  }
+
   function renderMenu() {
     var navHtml = categories.map(function (category) {
       return '<a class="order-nav__link" href="#' + category.id + '" data-category-link="' + category.id + '">' +
@@ -405,24 +427,29 @@
 
     categoryNav.innerHTML = navHtml;
 
+    var visibleCount = 0;
     var sectionsHtml = categories.map(function (category, index) {
       var categoryItems = items.filter(function (item) {
-        return item.cat === category.id;
+        return item.cat === category.id && matchesSearch(item, category);
       });
+
+      if (!categoryItems.length) return '';
+      visibleCount += categoryItems.length;
 
       var itemsHtml = categoryItems.map(function (item) {
         var hasOptions = item.options && item.options.length;
         var priceLabel = hasOptions
           ? money(item.options[0].price) + (item.options.length > 1 ? ' – ' + money(item.options[item.options.length - 1].price) : '')
           : money(item.price);
+        var descHtml = item.desc ? '<p class="item-card__desc">' + esc(item.desc) + '</p>' : '';
 
-        return '<article class="item-card" id="' + item.id + '" data-item-id="' + item.id + '">' +
+        return '<article class="item-card' + (item.desc ? '' : ' item-card--compact') + '" id="' + item.id + '" data-item-id="' + item.id + '">' +
           '<div class="item-card__content">' +
           '<div class="item-card__top">' +
           '<h4 class="item-card__name">' + esc(item.name) + '</h4>' +
           '<span class="item-card__price">' + priceLabel + '</span>' +
           '</div>' +
-          '<p class="item-card__desc">' + esc(item.desc) + '</p>' +
+          descHtml +
           '<div class="item-card__bottom">' +
           '<span class="item-card__tag">' + (hasOptions ? 'Choose your option' : '') + '</span>' +
           '<button class="item-add" type="button" data-add="' + item.id + '">' +
@@ -447,7 +474,17 @@
         '</section>';
     }).join('');
 
+    if (!visibleCount) {
+      sectionsHtml = '<div class="menu-empty">' +
+        '<span class="menu-empty__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>' +
+        '<h3>No dishes found</h3>' +
+        '<p>Try a different dish name, ingredient or category.</p>' +
+        '<button class="btn btn--outline" type="button" data-clear-search>Clear search</button>' +
+        '</div>';
+    }
+
     menuSections.innerHTML = sectionsHtml;
+    updateSearchStatus(visibleCount);
   }
 
   function updateCartIndicators() {
@@ -519,19 +556,33 @@
     cartBody.innerHTML = linesHtml;
 
     cartFoot.innerHTML = '<div class="cart-summary">' +
+      '<div class="cart-service">' +
+      '<span class="cart-service__label">Order type</span>' +
+      '<div class="service-toggle service-toggle--compact" role="group" aria-label="Order type">' +
+      '<button type="button" class="service-toggle__btn' + (service === 'pickup' ? ' is-active' : '') + '" data-service="pickup" aria-pressed="' + (service === 'pickup' ? 'true' : 'false') + '">Pickup</button>' +
+      '<button type="button" class="service-toggle__btn' + (service === 'delivery' ? ' is-active' : '') + '" data-service="delivery" aria-pressed="' + (service === 'delivery' ? 'true' : 'false') + '">Delivery</button>' +
+      '</div>' +
+      '</div>' +
       '<div class="cart-summary__row"><span>Subtotal</span><span>' + money(cartTotal()) + '</span></div>' +
       '<div class="cart-summary__row cart-summary__row--total"><span>Estimated total</span><strong>' + money(cartTotal()) + '</strong></div>' +
-      '<p class="cart-summary__note">Taxes and any delivery fees are confirmed on HeyEats. No payment is collected on this page.</p>' +
+      '<p class="cart-summary__note">' + (service === 'delivery'
+        ? 'Delivery fees, minimums and area are confirmed on HeyEats. No payment is collected on this page.'
+        : 'Pickup from 2666 Granville St, ready in 20–30 minutes. No payment is collected on this page.') + '</p>' +
       '</div>' +
       '<div class="cart-actions">' +
       '<button class="btn btn--gold btn--block" type="button" data-checkout>Continue to checkout' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>' +
       '<button class="btn btn--outline btn--block" type="button" data-browse-menu>Keep browsing</button>' +
+      '<div class="cart-actions__secondary">' +
+      '<button class="cart-clear" type="button" data-clear-cart>Clear cart</button>' +
+      '<a class="cart-heyeats" href="' + officialOrderUrl + '" target="_blank" rel="noopener noreferrer">Order on HeyEats</a>' +
+      '</div>' +
       '</div>';
   }
 
   function renderCheckoutDetails() {
     var current = checkoutDetails || {};
+    cartFoot.innerHTML = '';
     cartBody.innerHTML = '<div class="checkout-head">' +
       '<button class="checkout-back" type="button" data-back-cart><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Cart</button>' +
       '<h3>Checkout</h3>' +
@@ -544,11 +595,24 @@
       '<div class="field"><label for="checkout-time">Preferred time</label><input id="checkout-time" name="time" type="time" value="' + esc(current.time || '') + '"></div>' +
       '</div>' +
       '<div class="field"><label for="checkout-notes">Notes for the kitchen</label><textarea id="checkout-notes" name="notes" placeholder="Allergies, spice level or special instructions">' + esc(current.notes || '') + '</textarea></div>' +
+      '<p class="checkout-service-note" data-checkout-service-note>' + (service === 'delivery'
+        ? 'Delivery address, fees and timing are collected on HeyEats.'
+        : 'Pickup from 2666 Granville St. Your pickup time is confirmed on HeyEats.') + '</p>' +
       '<div class="checkout-note"><strong>This is a preview.</strong> Your details stay in this browser. Nothing is submitted and no payment is taken here.</div>' +
       '<button class="btn btn--gold btn--block" type="submit">Review your order</button>' +
       '</form>';
 
     var form = document.getElementById('checkout-form');
+    var serviceSelect = form.querySelector('#checkout-service');
+    if (serviceSelect) {
+      serviceSelect.addEventListener('change', function () {
+        var note = form.querySelector('[data-checkout-service-note]');
+        if (!note) return;
+        note.textContent = serviceSelect.value === 'delivery'
+          ? 'Delivery address, fees and timing are collected on HeyEats.'
+          : 'Pickup from 2666 Granville St. Your pickup time is confirmed on HeyEats.';
+      });
+    }
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       var nameInput = form.querySelector('#checkout-name');
@@ -595,12 +659,13 @@
       '<div class="review-list">' + linesHtml + '</div>' +
       '<div class="cart-summary">' +
       '<div class="cart-summary__row cart-summary__row--total"><span>Estimated total</span><strong>' + money(cartTotal()) + '</strong></div>' +
-      '<p class="cart-summary__note">No order has been placed yet. Continue to HeyEats to confirm availability, taxes, fees and payment.</p>' +
+      '<p class="cart-summary__note">No order has been placed yet. Continue to HeyEats to confirm availability, taxes, fees and payment. Your cart is not transferred automatically — copy the summary if you want to paste it into HeyEats.</p>' +
       '</div>';
 
     cartFoot.innerHTML = '<div class="cart-actions">' +
       '<a class="btn btn--gold btn--block" href="' + officialOrderUrl + '" target="_blank" rel="noopener noreferrer">Continue to HeyEats' +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>' +
+      '<button class="btn btn--outline btn--block" type="button" data-copy-order>Copy order summary</button>' +
       '<button class="btn btn--outline btn--block" type="button" data-back-cart>Back to cart</button>' +
       '</div>';
   }
@@ -655,6 +720,47 @@
     });
     saveCart();
     renderCart();
+  }
+
+  function clearCart() {
+    if (!cart.length) return;
+    cart = [];
+    checkoutStep = 'cart';
+    saveCart();
+    renderCart();
+    showToast('Your cart has been cleared');
+  }
+
+  function copyOrderSummary() {
+    var details = checkoutDetails || {};
+    var lines = cart.map(function (line) {
+      return line.qty + ' × ' + line.name + (line.option ? ' (' + line.option + ')' : '') + ' — ' + money(line.price * line.qty);
+    });
+    var text = 'Curry N Grill — ' + (details.service === 'delivery' ? 'Delivery' : 'Pickup') + '\n' +
+      (details.name ? 'Name: ' + details.name + '\n' : '') +
+      (details.phone ? 'Phone: ' + details.phone + '\n' : '') +
+      (details.time ? 'Time: ' + details.time + '\n' : '') +
+      (details.notes ? 'Notes: ' + details.notes + '\n' : '') +
+      '\n' + lines.join('\n') + '\n\nEstimated total: ' + money(cartTotal()) + '\n' +
+      'Order online: ' + officialOrderUrl;
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast('Order summary copied');
+      }).catch(function () {
+        showToast('Could not copy — please select the text manually.');
+      });
+    } else {
+      showToast('Copy is not available in this browser.');
+    }
+  }
+
+  function clearSearch() {
+    searchQuery = '';
+    if (searchInput) searchInput.value = '';
+    renderMenu();
+    window.dispatchEvent(new Event('scroll'));
+    if (searchInput) searchInput.focus();
   }
 
   function openCart() {
@@ -730,7 +836,7 @@
       '<div class="modal-dish__body">' +
       '<span class="modal-dish__cat">' + esc(categoryById(item.cat).name) + '</span>' +
       '<h2 id="item-modal-title">' + esc(item.name) + '</h2>' +
-      '<p class="modal-dish__desc">' + esc(item.desc) + '</p>' +
+      (item.desc ? '<p class="modal-dish__desc">' + esc(item.desc) + '</p>' : '') +
       '<p class="modal-dish__price" data-modal-price>' + money(activeOption ? activeOption.price : item.price) + '</p>' +
       optionsHtml +
       '<div class="option-group"><span class="option-group__label">Special instructions</span><textarea class="field" id="modal-note" rows="2" placeholder="Allergies, spice level or a note for the kitchen" style="width:100%;min-height:64px;padding:.6rem .7rem;border:1px solid var(--line-strong);background:var(--bg);color:var(--ink);font:inherit;font-size:.8rem;resize:vertical"></textarea></div>' +
@@ -784,12 +890,22 @@
     }, 2600);
   }
 
+  function updateServiceNote() {
+    if (!serviceNote) return;
+    if (service === 'delivery') {
+      serviceNote.innerHTML = '<strong>Delivery</strong> · Delivered by our ordering partner. Fees, minimums and delivery area are confirmed on HeyEats.';
+    } else {
+      serviceNote.innerHTML = '<strong>Pickup</strong> · Ready in 20–30 minutes at 2666 Granville St.';
+    }
+  }
+
   function syncServiceButtons() {
     document.querySelectorAll('[data-service]').forEach(function (button) {
       var isActive = button.getAttribute('data-service') === service;
       button.classList.toggle('is-active', isActive);
       button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
+    updateServiceNote();
   }
 
   function trapFocus(container, event) {
@@ -809,15 +925,18 @@
   }
 
   function setupCategorySpy() {
-    var links = Array.prototype.slice.call(document.querySelectorAll('[data-category-link]'));
-    var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
-
-    if (!sections.length) return;
-
     var queued = false;
     var lastActiveId = null;
 
     function update() {
+      var links = Array.prototype.slice.call(document.querySelectorAll('[data-category-link]'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('[data-section]'));
+
+      if (!sections.length) {
+        queued = false;
+        return;
+      }
+
       var offset = 190;
       var activeId = sections[0].id;
       var bestDistance = Infinity;
@@ -885,6 +1004,17 @@
         section.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
       }, 200);
     }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      searchQuery = searchInput.value.trim();
+      renderMenu();
+      window.dispatchEvent(new Event('scroll'));
+    });
+    searchInput.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') clearSearch();
+    });
   }
 
   renderMenu();
@@ -957,6 +1087,21 @@
       return;
     }
 
+    if (event.target.closest('[data-clear-cart]')) {
+      clearCart();
+      return;
+    }
+
+    if (event.target.closest('[data-copy-order]')) {
+      copyOrderSummary();
+      return;
+    }
+
+    if (event.target.closest('[data-clear-search]')) {
+      clearSearch();
+      return;
+    }
+
     if (event.target.closest('[data-open-cart]')) {
       openCart();
       return;
@@ -978,6 +1123,17 @@
       saveService(service);
       syncServiceButtons();
       if (checkoutDetails) checkoutDetails.service = service;
+      if (!cartDrawer.hidden && checkoutStep === 'cart') renderCart();
+      var checkoutService = document.getElementById('checkout-service');
+      if (checkoutService) {
+        checkoutService.value = service;
+        var checkoutNote = document.querySelector('[data-checkout-service-note]');
+        if (checkoutNote) {
+          checkoutNote.textContent = service === 'delivery'
+            ? 'Delivery address, fees and timing are collected on HeyEats.'
+            : 'Pickup from 2666 Granville St. Your pickup time is confirmed on HeyEats.';
+        }
+      }
     }
   });
 

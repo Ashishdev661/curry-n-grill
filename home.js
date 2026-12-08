@@ -68,7 +68,7 @@
     themeButtons.forEach(function (button) {
       button.setAttribute('aria-busy', 'true');
     });
-    window.setTimeout(finishThemeTransition, 3400);
+    window.setTimeout(finishThemeTransition, 1000);
 
     try {
       var transition = document.startViewTransition(function () {
@@ -92,7 +92,7 @@
                 ]
               },
             {
-              duration: 3000,
+              duration: 600,
               easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
               pseudoElement: expanding
                 ? '::view-transition-new(root)'

@@ -1,6 +1,14 @@
 # Image credits
 
-The following photographs were added to the project from public-domain or CC0 sources. Images were resized and recompressed for the web.
+## Official Curry N Grill assets
+
+The official Curry N Grill wordmark (`logo.png`) and the following restaurant photographs were sourced from the restaurant's public website, https://curryngrill.ca, and are used to represent the restaurant's own food and brand:
+
+`official-butter-chicken.jpg`, `official-biryani.jpg`, `official-biryani-alt.jpg`, `official-chicken-65.jpg`, `official-chicken-65-alt.jpg`, `official-chicken-tikka.jpg`, `official-cocktail.jpg`, `official-curry.jpg`, `official-naan.jpg`, `official-okra.jpg`, `official-paratha.jpg`, `official-tandoori-chicken.jpg`, `official-tandoori-platter.jpg`, `official-thali.jpg`, `official-thali-alt.jpg`.
+
+## Additional CC0 / public-domain / attributed images
+
+The following photographs were added to the project from public-domain, CC0 or attributed Creative Commons sources. Images were resized and recompressed for the web.
 
 | File | Source | Creator / licence |
 | --- | --- | --- |
@@ -26,5 +34,8 @@ The following photographs were added to the project from public-domain or CC0 so
 | `gajar-halwa.jpg` | [WordPress Photo Directory](https://pd.w.org/2022/05/784628b7a2cb0c4b9.50766584-2048x1536.jpg) | Pratiksha · CC0 |
 | `fish-tikka.jpg` | [Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/c/c7/Fish_Tikka.JPG) | Miansari66 · public domain / CC0 |
 | `veg-thali.jpg` | [WordPress Photo Directory](https://pd.w.org/2025/07/301687f0ae644fb10.86578462-1536x2048.jpeg) | kinjaldalwadi · CC0 |
+| `steamed-rice.jpg` | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steamed_rice_in_bowl_01.jpg) | CC0 |
+| `brown-rice.jpg` | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bowl_of_Cooked_Brown_Rice.jpg) | CC BY-SA 4.0 |
+| `prawn-fry.jpg` | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:South_Indian_prawn_fry.jpg) | CC BY-SA 4.0 |
 
 The remaining images (`hero-thali.jpg`, `chef.jpg`, `bar.jpg`, `cocktail.jpg`, `cta.jpg`, `spices.jpg`, `gallery-2.jpg`, `gallery-3.jpg`, `dish-*.jpg`) were already part of the Curry N Grill project and are retained as original restaurant assets.

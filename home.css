@@ -51,7 +51,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 96px;
+  scroll-padding-top: 110px;
   background: var(--bg);
 }
 
@@ -2633,5 +2633,107 @@ html:not([data-theme="dark"])::view-transition-new(root) {
   .js [data-reveal] {
     opacity: 1;
     transform: none;
+  }
+}
+/* --------------------------------------------------------------------------
+   Official brand lockup and dark brand chrome
+   -------------------------------------------------------------------------- */
+.brand__logo {
+  display: block;
+  width: auto;
+  height: 60px;
+}
+
+.brand--mobile .brand__logo {
+  height: 46px;
+}
+
+.brand--footer .brand__logo {
+  height: 64px;
+  padding: 10px 14px;
+  background: var(--deep);
+  border-radius: 2px;
+}
+
+.site-header {
+  background: #17130f;
+  color: #f7f1e6;
+  border-bottom-color: rgba(247, 241, 230, 0.12);
+}
+
+.site-header .nav-link {
+  color: rgba(247, 241, 230, 0.72);
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link.is-active {
+  color: var(--gold-bright);
+}
+
+.site-header .nav-link::after {
+  background: var(--gold-bright);
+}
+
+.site-header .theme-toggle,
+.site-header .menu-toggle {
+  border-color: rgba(247, 241, 230, 0.28);
+  color: #f7f1e6;
+}
+
+.site-header .theme-toggle:hover,
+.site-header .menu-toggle:hover {
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+  background: rgba(201, 161, 92, 0.12);
+}
+
+.mobile-menu__panel {
+  background: #17130f;
+  color: #f7f1e6;
+  border-left-color: rgba(247, 241, 230, 0.12);
+}
+
+.mobile-menu__top,
+.mobile-nav a {
+  border-bottom-color: rgba(247, 241, 230, 0.12);
+}
+
+.mobile-nav a span {
+  color: rgba(247, 241, 230, 0.45);
+}
+
+.mobile-nav a:hover {
+  color: var(--gold-bright);
+}
+
+.mobile-menu__close,
+.mobile-menu .theme-toggle {
+  border-color: rgba(247, 241, 230, 0.24);
+  color: #f7f1e6;
+}
+
+.mobile-menu__close:hover,
+.mobile-menu .theme-toggle:hover {
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+}
+
+.mobile-menu__phone {
+  color: rgba(247, 241, 230, 0.6);
+}
+
+.mobile-menu__phone:hover {
+  color: var(--gold-bright);
+}
+
+@media (max-width: 760px) {
+  .site-header .brand__logo {
+    height: 44px;
+  }
+}
+
+@media (max-width: 980px) {
+  .topbar__note {
+    display: none;
   }
 }

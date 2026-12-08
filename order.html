@@ -7,8 +7,21 @@
   <title>Order Online — Curry N Grill | Granville Street, Vancouver</title>
   <meta name="description"
     content="Browse the Curry N Grill menu and build your pickup or delivery order. Tandoor-fired dishes, curries, biryani and breads from Granville Street, Vancouver.">
-  <meta name="theme-color" content="#f3ede2">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#17130f">
+  <link rel="canonical" href="https://ashishdev661.github.io/curry-n-grill/order.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Curry N Grill">
+  <meta property="og:title" content="Order Online — Curry N Grill | Granville Street, Vancouver">
+  <meta property="og:description"
+    content="Browse the full Curry N Grill menu and build a pickup or delivery order. Tandoor-fired dishes, curries, biryani and breads from Granville Street, Vancouver.">
+  <meta property="og:url" content="https://ashishdev661.github.io/curry-n-grill/order.html">
+  <meta property="og:image"
+    content="https://ashishdev661.github.io/curry-n-grill/assets/images/spices.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/images/logo.png" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/spices.jpg" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -31,35 +44,21 @@
 </head>
 
 <body>
-  <svg class="svg-sprite" aria-hidden="true" focusable="false">
-    <symbol id="spice-mark" viewBox="0 0 48 48">
-      <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".45" />
-      <g fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M24 6.5c2.8 4.8 2.8 8.8 0 13.5-2.8-4.7-2.8-8.7 0-13.5Z" />
-        <path d="M24 41.5c-2.8-4.8-2.8-8.8 0-13.5 2.8 4.7 2.8 8.7 0 13.5Z" />
-        <path d="M6.5 24c4.8-2.8 8.8-2.8 13.5 0-4.7 2.8-8.7 2.8-13.5 0Z" />
-        <path d="M41.5 24c-4.8 2.8-8.8 2.8-13.5 0 4.7-2.8 8.7-2.8 13.5 0Z" />
-        <path d="M11.6 11.6c4.9 1.5 7.7 4.3 9.2 9.2-4.9-1.5-7.7-4.3-9.2-9.2Z" />
-        <path d="M36.4 36.4c-4.9-1.5-7.7-4.3-9.2-9.2 4.9 1.5 7.7 4.3 9.2 9.2Z" />
-        <path d="M36.4 11.6c-1.5 4.9-4.3 7.7-9.2 9.2 1.5-4.9 4.3-7.7 9.2-9.2Z" />
-        <path d="M11.6 36.4c1.5-4.9 4.3-7.7 9.2-9.2-1.5 4.9-4.3 7.7-9.2 9.2Z" />
-      </g>
-      <path d="M24 17.5c3.2 3.7 3.2 7.1 0 11.8-3.2-4.7-3.2-8.1 0-11.8Z" fill="currentColor" />
-    </symbol>
-  </svg>
-
   <a class="skip-link" href="#menu">Skip to menu</a>
+
+  <noscript>
+    <div class="noscript-note">
+      <p>Our interactive menu needs JavaScript. You can still order directly on
+        <a href="https://app.heyeats.shop/store/curry-n-grill-east-indian-bistro-ltd/shop/" target="_blank"
+          rel="noopener noreferrer">HeyEats</a> or call <a href="tel:+16045698191">+1 604-569-8191</a>.</p>
+    </div>
+  </noscript>
 
   <header class="order-header" id="order-header">
     <div class="order-header__inner">
       <a class="brand" href="index.html" aria-label="Curry N Grill — home">
-        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
-          <use href="#spice-mark"></use>
-        </svg>
-        <span class="brand__text">
-          <span class="brand__name">Curry <i>n</i> Grill</span>
-          <span class="brand__sub">East Indian Bistro</span>
-        </span>
+        <img class="brand__logo" src="assets/images/logo.png" alt="Curry N Grill — East Indian Bistro"
+          width="270" height="104">
       </a>
 
       <div class="order-header__actions">
@@ -94,7 +93,7 @@
             <path d="M9 7V5.5a3 3 0 0 1 6 0V7" />
           </svg>
           <span class="cart-button__label">Your order</span>
-          <span class="cart-button__count" data-cart-count>0</span>
+          <span class="cart-button__count" data-cart-count aria-live="polite">0</span>
         </button>
       </div>
     </div>
@@ -103,7 +102,7 @@
   <main id="menu">
     <section class="order-hero">
       <div class="order-hero__media" aria-hidden="true">
-        <img src="assets/images/spices.jpg" alt="" width="1200" height="675">
+        <img src="assets/images/spices.jpg" alt="" width="1200" height="675" fetchpriority="high">
       </div>
       <div class="order-hero__scrim" aria-hidden="true"></div>
 
@@ -129,6 +128,9 @@
               aria-pressed="false">Delivery</button>
           </div>
 
+          <p class="order-hero__service-note" data-service-note aria-live="polite">
+            <strong>Pickup</strong> · Ready in 20–30 minutes at 2666 Granville St.
+          </p>
           <p class="order-hero__note">Menu preview — orders are completed securely on HeyEats.</p>
         </div>
       </div>
@@ -151,6 +153,21 @@
             confirmed at checkout with our ordering partner.</p>
         </header>
 
+        <div class="menu-tools">
+          <label class="menu-search" for="menu-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <input id="menu-search" type="search" placeholder="Search dishes, ingredients or categories"
+              autocomplete="off" aria-label="Search the menu">
+            <button class="menu-search__clear" type="button" data-clear-search hidden
+              aria-label="Clear search">Clear</button>
+          </label>
+          <p class="menu-search__status" data-search-status aria-live="polite"></p>
+        </div>
+
         <div id="menu-sections" class="menu-sections"></div>
 
         <div class="menu-footnote">
@@ -166,13 +183,8 @@
   <footer class="order-footer">
     <div class="shell order-footer__inner">
       <a class="brand brand--footer" href="index.html" aria-label="Curry N Grill — home">
-        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
-          <use href="#spice-mark"></use>
-        </svg>
-        <span class="brand__text">
-          <span class="brand__name">Curry <i>n</i> Grill</span>
-          <span class="brand__sub">East Indian Bistro</span>
-        </span>
+        <img class="brand__logo" src="assets/images/logo.png" alt="Curry N Grill — East Indian Bistro"
+          width="270" height="104">
       </a>
       <p>2666 Granville St, Vancouver, BC · <a href="tel:+16045698191">+1 604-569-8191</a></p>
       <p>© <span id="year">2026</span> Curry N Grill East Indian Bistro.</p>
@@ -217,7 +229,7 @@
 
   <div class="mobile-cart-bar" id="mobile-cart-bar" hidden>
     <button type="button" class="mobile-cart-bar__button" data-open-cart>
-      <span class="mobile-cart-bar__count" data-cart-count>0</span>
+      <span class="mobile-cart-bar__count" data-cart-count aria-live="polite">0</span>
       <span>View your order</span>
       <strong data-cart-total>$0.00</strong>
     </button>
