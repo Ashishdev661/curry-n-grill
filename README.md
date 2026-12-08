@@ -33,7 +33,7 @@ The 71 menu items, prices and options were cross-checked against the restaurant'
 
 ## Deployment
 
-The repository includes a GitHub Actions workflow (`.github/workflows/pages.yml`) that publishes the production files to GitHub Pages on every push to `main`. The workflow copies only the site files into a `dist` directory before uploading, so repository metadata is not published.
+GitHub Pages publishes this repository from the root of the `main` branch. Every push to `main` rebuilds the site automatically; there is no separate build step. The live site is https://ashishdev661.github.io/curry-n-grill/.
 
 ## Image credits
 
