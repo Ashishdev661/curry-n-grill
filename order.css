@@ -2447,7 +2447,7 @@ html:not([data-theme="dark"])::view-transition-new(root) {
   color: var(--hero-accent);
 }
 
-.order-hero__copy > p {
+.order-hero__copy>p {
   color: var(--hero-ink-muted);
 }
 
@@ -2576,30 +2576,61 @@ html:not([data-theme="dark"])::view-transition-new(root) {
 }
 
 @keyframes order-float-a {
-  0%, 100% { transform: translate3d(0, 0, 90px) rotate(-1deg); }
-  50% { transform: translate3d(0, -11px, 90px) rotate(1deg); }
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 90px) rotate(-1deg);
+  }
+
+  50% {
+    transform: translate3d(0, -11px, 90px) rotate(1deg);
+  }
 }
 
 @keyframes order-float-b {
-  0%, 100% { transform: translate3d(0, 0, 110px) rotate(1deg); }
-  50% { transform: translate3d(0, 9px, 110px) rotate(-1deg); }
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 110px) rotate(1deg);
+  }
+
+  50% {
+    transform: translate3d(0, 9px, 110px) rotate(-1deg);
+  }
 }
 
-.js .order-hero__copy > *,
+.js .order-hero__copy>*,
 .js .order-hero__panel {
   opacity: 0;
   translate: 0 24px;
   animation: order-hero-in 0.95s var(--ease) forwards;
 }
 
-.js .order-hero__copy > :nth-child(1) { animation-delay: 0.08s; }
-.js .order-hero__copy > :nth-child(2) { animation-delay: 0.16s; }
-.js .order-hero__copy > :nth-child(3) { animation-delay: 0.26s; }
-.js .order-hero__copy > :nth-child(4) { animation-delay: 0.36s; }
-.js .order-hero__panel { animation-delay: 0.3s; }
+.js .order-hero__copy> :nth-child(1) {
+  animation-delay: 0.08s;
+}
+
+.js .order-hero__copy> :nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.js .order-hero__copy> :nth-child(3) {
+  animation-delay: 0.26s;
+}
+
+.js .order-hero__copy> :nth-child(4) {
+  animation-delay: 0.36s;
+}
+
+.js .order-hero__panel {
+  animation-delay: 0.3s;
+}
 
 @keyframes order-hero-in {
-  to { opacity: 1; translate: 0 0; }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
 }
 
 /* ---------- Menu head + tools ---------- */
@@ -2974,6 +3005,7 @@ body[data-menu-view="visual"] .item-card__media img {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .order-hero__copy,
   .order-hero__panel {
     transform: none !important;
@@ -2983,7 +3015,7 @@ body[data-menu-view="visual"] .item-card__media img {
     animation: none !important;
   }
 
-  .js .order-hero__copy > *,
+  .js .order-hero__copy>*,
   .js .order-hero__panel {
     opacity: 1 !important;
     translate: none !important;
@@ -3159,4 +3191,27 @@ body[data-menu-view="visual"] .item-card__media img {
   .menu-view {
     width: 100%;
   }
+}
+
+/* ==========================================================================
+   Clean WebLabZ-style order hero: solid theme background + mesh only
+   ========================================================================== */
+.order-hero,
+[data-theme="light"] .order-hero,
+[data-theme="dark"] .order-hero {
+  background: var(--bg);
+  border-bottom: 1px solid var(--line-strong);
+  box-shadow: none;
+}
+
+.order-hero__media,
+.order-hero__scrim,
+.order-hero__glow {
+  display: none !important;
+}
+
+.order-hero__mesh,
+[data-theme="dark"] .order-hero__mesh {
+  opacity: 0.8;
+  mix-blend-mode: normal;
 }

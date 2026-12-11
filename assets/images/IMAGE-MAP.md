@@ -2,6 +2,8 @@
 
 This file documents the active image-to-dish mapping used by `order.js` and the homepage. It is intentionally explicit so future menu edits do not accidentally reintroduce duplicate or misleading photography.
 
+Every one of the 71 menu items has its own unique image file. No photograph is shared between unrelated dishes. Photographs in `assets/images/dishes/` are 1200x900 crops. Items marked **representative** use an authentic photograph of the same dish family where an exact photograph of the restaurant's preparation was not available; they are never reused for another menu item.
+
 ## Canonical photography
 
 | Menu item | Image | Notes |
@@ -9,74 +11,74 @@ This file documents the active image-to-dish mapping used by `order.js` and the 
 | Samosa | `samosa.jpg` | Exact |
 | Vegetable Pakora | `pakora.jpg` | Exact |
 | Chicken 65 | `official-chicken-65.jpg` | Official restaurant photo |
-| Onion Bhaji | `pakora.jpg` | Category-level pakora/bhaji photo |
-| Chilli Paneer | `paneer-tikka.jpg` | Category-level crisp paneer photo |
-| Fish Pakoda | `fish-tikka.jpg` | Category-level fish photo |
+| Onion Bhaji | `dishes/onion-bhaji.jpg` | Exact kanda bhaji |
+| Chilli Paneer | `dishes/chilli-paneer.jpg` | Representative Indo-Chinese chilli paneer |
+| Fish Pakoda | `dishes/fish-pakoda.jpg` | Exact fish pakora |
 | Tandoori Chicken | `official-tandoori-chicken.jpg` | Official restaurant photo |
-| Chicken Tikka | `official-chicken-tikka.jpg` | Official restaurant photo |
-| Malai Chicken Tikka | `official-chicken-tikka.jpg` | Category-level tikka photo |
-| Chicken Hara Bhara | `official-chicken-65-alt.jpg` | Green chicken preparation |
-| Lamb Sheek Kebab | `seekh-kebab.jpg` | Category-level kebab photo |
-| Tandoori Lamb Chop | `lamb-chops.jpg` | Exact |
-| Paneer Tikka | `paneer-tikka.jpg` | Exact |
-| Paneer Malai Tikka | `paneer-tikka.jpg` | Category-level paneer tikka photo |
-| Soya Chaap | `placeholder-tandoor.jpg` | Neutral placeholder — no verified photo |
-| Gilafi Seekh Kebab | `seekh-kebab.jpg` | Category-level kebab photo |
+| Chicken Tikka | `dishes/chicken-tikka.jpg` | Exact chicken tikka skewers |
+| Malai Chicken Tikka | `dishes/malai-chicken-tikka.jpg` | Exact malai chicken tikka |
+| Chicken Hara Bhara | `official-chicken-65-alt.jpg` | Representative green herb chicken (official photo) |
+| Lamb Sheek Kebab | `seekh-kebab.jpg` | Representative seekh kebab |
+| Tandoori Lamb Chop | `lamb-chops.jpg` | Exact tandoori lamb chops |
+| Paneer Tikka | `dishes/paneer-tikka.jpg` | Exact paneer tikka |
+| Paneer Malai Tikka | `dishes/paneer-malai-tikka.jpg` | Exact paneer malai tikka |
+| Soya Chaap | `dishes/soya-chaap.jpg` | Exact soya chaap |
+| Gilafi Seekh Kebab | `dishes/gilafi-seekh-kebab.jpg` | Representative mixed seekh/lamb skewers |
 | Butter Chicken | `official-butter-chicken.jpg` | Official restaurant photo |
-| Chicken Rara | `official-curry.jpg` | Category-level red curry photo |
-| Chicken Salan | `official-curry.jpg` | Category-level red curry photo |
-| Chicken Korma | `korma.jpg` | Category-level korma photo |
-| Murg Musallam | `official-tandoori-platter.jpg` | Category-level tandoori platter |
-| Chicken Tikka Masala | `official-curry.jpg` | Category-level red curry photo |
-| Peshawari Lamb Chop Masala | `lamb-chops.jpg` | Category-level lamb chop photo |
-| Nalli Nihari | `placeholder-stew.jpg` | Neutral placeholder — no verified photo |
-| Mutton Bhuna | `lamb-masala.jpg` | Category-level lamb photo |
-| Mutton Korma | `korma.jpg` | Category-level korma photo |
-| Lamb Saag | `palak-paneer.jpg` | Category-level saag photo |
-| Crispy Ginger Lamb | `lamb-masala.jpg` | Category-level lamb photo |
-| Lamb Tikka Masala | `lamb-masala.jpg` | Category-level lamb photo |
-| Sikandari Raan | `placeholder-lamb.jpg` | Neutral placeholder — no verified photo |
-| Dal Bukhara | `dal-makhani.jpg` | Category-level dal photo |
-| Barwan Mirch Ka Salan | `placeholder-vegetable-2.jpg` | Neutral placeholder — no verified photo |
-| Jackfruit Salan | `placeholder-vegetable.jpg` | Neutral placeholder — no verified photo |
-| Bhindi Do Pyaza | `official-okra.jpg` | Official restaurant photo |
-| Tawa Sabzi | `placeholder-vegetable-3.jpg` | Neutral placeholder — no verified photo |
-| Aloo Gobi | `placeholder-vegetable-4.jpg` | Neutral placeholder — no verified photo |
-| Paneer Makhani | `paneer-masala.jpg` | Category-level paneer curry photo |
-| Paneer Lababdar | `paneer-masala.jpg` | Category-level paneer curry photo |
-| Khadi Paneer | `placeholder-paneer.jpg` | Neutral placeholder — no verified photo |
-| Palak Paneer | `palak-paneer.jpg` | Exact |
-| Shahi Paneer | `paneer-masala.jpg` | Category-level paneer curry photo |
-| Chicken Biryani | `official-biryani.jpg` | Official restaurant photo |
-| Mutton Biryani | `official-biryani-alt.jpg` | Official restaurant photo |
-| Jackfruit Biryani | `official-biryani.jpg` | Category-level biryani photo |
-| Prawns Biryani | `official-biryani-alt.jpg` | Category-level biryani photo |
-| Steamed Rice | `steamed-rice.jpg` | Exact |
-| Brown Rice | `brown-rice.jpg` | Exact |
-| Spinach Naan Cheese | `official-naan.jpg` | Category-level stuffed bread photo |
-| Pudina Naan | `naan.jpg` | Category-level naan photo |
-| Tandoori Roti | `naan.jpg` | Category-level bread photo |
-| Triangle Butter Paratha | `official-paratha.jpg` | Category-level paratha photo |
-| Butter Naan | `naan.jpg` | Category-level naan photo |
-| Lachha Paratha | `official-naan.jpg` | Category-level paratha photo |
-| Chilli Lachha Paratha | `official-paratha.jpg` | Category-level paratha photo |
-| Naan | `naan.jpg` | Category-level naan photo |
-| Garlic Naan | `naan.jpg` | Category-level naan photo |
-| Tandoori Butter Roti | `naan.jpg` | Category-level bread photo |
-| Grilled Salmon | `grilled-salmon.jpg` | Exact |
-| Malvani Fish Curry | `placeholder-seafood.jpg` | Neutral placeholder — no verified photo |
-| Fish Tikka | `fish-tikka.jpg` | Exact |
-| Jumbo Crispy Prawn | `prawn-fry.jpg` | Category-level prawn photo |
-| Prawns Coconut Curry | `prawn-curry.jpg` | Exact |
-| Gulab Jamun | `gulab-jamun.jpg` | Exact |
-| Rasmalai | `rasmalai.jpg` | Exact |
-| Gajar ka Halwa | `gajar-halwa.jpg` | Exact |
-| Chocolate Brownie | `brownie.jpg` | Exact |
-| Lunch Veg Thali | `veg-thali.jpg` | Exact |
-| Lunch Non Veg Thali | `thali.jpg` | Exact |
-| Mahabali Veg Thali | `official-thali.jpg` | Official restaurant photo |
-| Mahabali Non Veg Thali | `official-thali-alt.jpg` | Official restaurant photo |
-| Tawa Aloo Paratha | `official-paratha.jpg` | Category-level paratha photo |
+| Chicken Rara | `dishes/chicken-rara.jpg` | Representative chicken curry |
+| Chicken Salan | `dishes/chicken-salan.jpg` | Representative chicken salan-style curry |
+| Chicken Korma | `dishes/chicken-korma.jpg` | Exact chicken korma |
+| Murg Musallam | `official-tandoori-platter.jpg` | Representative tandoori platter (official photo) |
+| Chicken Tikka Masala | `dishes/chicken-tikka-masala.jpg` | Exact chicken tikka masala |
+| Peshawari Lamb Chop Masala | `dishes/peshawari-lamb-chop-masala.jpg` | Representative lamb chops with pilaf |
+| Nalli Nihari | `dishes/nalli-nihari.jpg` | Exact nalli nihari |
+| Mutton Bhuna | `dishes/mutton-bhuna.jpg` | Exact bhuna gosht |
+| Mutton Korma | `dishes/mutton-korma.jpg` | Exact mutton korma |
+| Lamb Saag | `dishes/lamb-saag.jpg` | Exact saag lamb |
+| Crispy Ginger Lamb with Brown Rice | `dishes/crispy-ginger-lamb.jpg` | Representative rack of lamb with desi masala |
+| Lamb Tikka Masala | `dishes/lamb-tikka-masala.jpg` | Representative lamb shanks in masala |
+| Sikandari Raan | `dishes/sikandari-raan.jpg` | Exact whole-leg raan |
+| Dal Bukhara | `dal-makhani.jpg` | Representative dal makhani |
+| Barwan Mirch Ka Salan | `dishes/bharwan-mirch-salan.jpg` | Exact Hyderabadi stuffed mirchi salan |
+| Jackfruit Salan | `dishes/jackfruit-salan.jpg` | Exact jackfruit curry |
+| Bhindi Do Pyaza | `official-okra.jpg` | Official restaurant photo (okra) |
+| Tawa Sabzi | `dishes/tawa-sabzi.jpg` | Representative Punjabi mixed sabzi |
+| Aloo Gobi | `dishes/aloo-gobi.jpg` | Exact vegan aloo gobi |
+| Paneer Makhani | `dishes/paneer-makhani.jpg` | Exact paneer butter masala |
+| Paneer Lababdar | `dishes/paneer-lababdar.jpg` | Dish-named paneer tikka lababdar |
+| Khadi Paneer | `dishes/khadi-paneer.jpg` | Representative paneer and capsicum sabzi |
+| Palak Paneer | `palak-paneer.jpg` | Exact palak paneer |
+| Shahi Paneer | `dishes/shahi-paneer.jpg` | Exact shahi paneer |
+| Chicken Biryani | `dishes/chicken-biryani.jpg` | Exact chicken biryani |
+| Mutton Biryani | `dishes/mutton-biryani.jpg` | Exact mutton biryani |
+| Jackfruit Biryani | `dishes/jackfruit-biryani.jpg` | Exact kathal (jackfruit) dum biryani |
+| Prawns Biryani | `dishes/prawns-biryani.jpg` | Exact prawn biryani |
+| Steamed Rice | `steamed-rice.jpg` | Exact steamed rice |
+| Brown Rice | `brown-rice.jpg` | Exact brown rice |
+| Spinach Naan Cheese | `dishes/spinach-naan-cheese.jpg` | Representative cheese naan |
+| Pudina Naan | `dishes/pudina-naan.jpg` | Representative naan baked in a tandoor |
+| Tandoori Roti | `dishes/tandoori-roti.jpg` | Exact tandoori rotis |
+| Triangle Butter Paratha (2 pcs) | `dishes/triangle-butter-paratha.jpg` | Exact triangle paratha |
+| Butter Naan | `dishes/butter-naan.jpg` | Exact butter naan |
+| Lachha Paratha | `dishes/lachha-paratha.jpg` | Exact lachha paratha |
+| Chilli Lachha Paratha | `dishes/chilli-lachha-paratha.jpg` | Representative lachha paratha platter |
+| Naan | `dishes/naan.jpg` | Exact naan |
+| Garlic Naan | `dishes/garlic-naan.jpg` | Exact garlic naan |
+| Tandoori Butter Roti | `dishes/tandoori-butter-roti.jpg` | Exact butter tandoori roti |
+| Grilled Salmon with Lemon (6oz) Butter Sauce | `grilled-salmon.jpg` | Exact grilled salmon |
+| Malvani Fish Curry | `dishes/malvani-fish-curry.jpg` | Representative Malvani fish thali |
+| Fish Tikka | `fish-tikka.jpg` | Exact fish tikka |
+| Jumbo Crispy Prawn (8 pcs) | `prawn-fry.jpg` | Representative prawn fry |
+| Prawns Coconut Curry | `prawn-curry.jpg` | Exact prawn curry |
+| Gulab Jamun with Ice Cream | `gulab-jamun.jpg` | Exact gulab jamun |
+| Rasmalai | `rasmalai.jpg` | Exact rasmalai |
+| Gajar ka Halwa | `gajar-halwa.jpg` | Exact gajar ka halwa |
+| Chocolate Brownie | `brownie.jpg` | Exact chocolate brownie |
+| Lunch Veg Thali | `veg-thali.jpg` | Exact veg thali |
+| Lunch Non Veg Thali | `thali.jpg` | Exact non-veg thali |
+| Mahabali Special Veg Thali | `official-thali.jpg` | Official restaurant photo |
+| Mahabali Special Non Veg Thali | `official-thali-alt.jpg` | Official restaurant photo |
+| Tawa Aloo Paratha | `dishes/tawa-aloo-paratha.jpg` | Exact aloo paratha |
 
 ## Duplicate files retired from active use
 
@@ -90,7 +92,7 @@ These files are retained for archival purposes but are no longer referenced by t
 
 ## Placeholders
 
-The placeholder files are deliberately neutral editorial cards, not photographs of specific dishes. They are used only where no verified photograph exists:
+No placeholder image is referenced by the live menu. All 71 items now use a photograph. The placeholder files remain in the repository only as archived fallbacks:
 
 - `placeholder-curry.jpg`
 - `placeholder-stew.jpg`

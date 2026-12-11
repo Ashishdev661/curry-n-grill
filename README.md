@@ -19,11 +19,11 @@ Plain HTML, CSS and JavaScript. No build step and no runtime dependencies. Googl
 
 ## Visual refinements
 
-- Light-theme heroes use a framed editorial image on a warm ivory background, with a defined border and shadow, while dark theme keeps the original full-bleed treatment.
+- Both heroes use a solid theme background with no background photograph: cream/ivory in light theme and near-black in dark theme. The interactive triangular mesh is drawn in black on light and white on dark, keeping the WebLabZ-style contrast while preserving pointer deformation, magnification, click waves and parallax.
 - Pickup/Delivery and Compact/Visual controls use animated segmented indicators with `aria-pressed` state and session/local persistence.
 - The “View menu” label is a non-interactive control title; only Compact and Visual are selectable.
 - Two logo assets are used: `logo-dark.png` for dark theme and `logo-light.png` for light theme. Both preserve the official wordmark composition; the light version uses dark ink and gold accents on a warm-white plate.
-- Menu photography is documented in `assets/images/IMAGE-MAP.md`. Duplicate files are retired from active use, and neutral placeholders are used only where no verified dish photograph exists.
+- Menu photography is documented in `assets/images/IMAGE-MAP.md` and credited in `assets/images/CREDITS.md`. All 71 menu items now use a unique dish photograph, with no shared images between unrelated dishes and no active placeholders.
 
 ## Local preview
 

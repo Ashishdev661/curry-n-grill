@@ -113,8 +113,9 @@
       var dark = document.documentElement.dataset.theme === 'dark';
       // Dark theme keeps the warm gold wireframe. Light theme uses the
       // restaurant ink colour so the mesh reads clearly on cream/ivory.
-      var ink = dark ? '224,189,124' : '75,66,56';
-      var baseAlpha = dark ? 0.24 : 0.18;
+      // WebLabZ-style contrast: black geometry on light, white on dark.
+      var ink = dark ? '255,255,255' : '0,0,0';
+      var baseAlpha = dark ? 0.28 : 0.22;
       ctx.clearRect(0, 0, width, height);
 
       ctx.beginPath();
