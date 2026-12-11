@@ -98,42 +98,42 @@
     { id: 'tandoori-lamb-chop', cat: 'tandoor', name: 'Tandoori Lamb Chop', price: 33, desc: 'Succulent lamb chops marinated with bold Indian spices, slow-cooked in a tandoor for a smoky, tender bite.', image: 'lamb-chops.jpg' },
     { id: 'paneer-tikka', cat: 'tandoor', name: 'Paneer Tikka', price: 19, desc: 'Soft paneer cubes marinated in spiced yogurt, charred in a tandoor and served with chutney.', image: 'paneer-tikka.jpg' },
     { id: 'paneer-malai-tikka', cat: 'tandoor', name: 'Paneer Malai Tikka', price: 19, desc: 'Creamy and mildly spiced paneer kebabs infused with yogurt and cashew paste for a delicate, rich flavour.', image: 'paneer-tikka.jpg' },
-    { id: 'soya-chaap', cat: 'tandoor', name: 'Soya Chaap', price: 18, desc: 'Protein-rich soya chaap marinated in traditional tandoori spices, grilled to smoky perfection.', image: 'paneer-tikka.jpg', options: [{ label: 'Malai', price: 18 }, { label: 'Achari', price: 18 }, { label: 'Roasted', price: 18 }] },
+    { id: 'soya-chaap', cat: 'tandoor', name: 'Soya Chaap', price: 18, desc: 'Protein-rich soya chaap marinated in traditional tandoori spices, grilled to smoky perfection.', image: 'placeholder-tandoor.jpg', options: [{ label: 'Malai', price: 18 }, { label: 'Achari', price: 18 }, { label: 'Roasted', price: 18 }] },
     { id: 'gilafi-seekh-kebab', cat: 'tandoor', name: 'Gilafi Seekh Kebab', price: 19.99, desc: 'Chicken mince with ginger, garlic, chopped bell pepper and cardamom flavour.', image: 'seekh-kebab.jpg' },
 
-    { id: 'butter-chicken', cat: 'chicken', name: 'Butter Chicken', price: 19.99, desc: 'Tender tandoori chicken simmered in a rich, creamy tomato-butter sauce with a perfect balance of spices.', image: 'dish-butter-chicken.jpg' },
-    { id: 'chicken-rara', cat: 'chicken', name: 'Chicken Rara', price: 19.99, desc: 'Hearty North Indian dish with succulent chicken cooked in a thick, spiced gravy with minced chicken for extra depth.', image: 'chicken-curry.jpg' },
+    { id: 'butter-chicken', cat: 'chicken', name: 'Butter Chicken', price: 19.99, desc: 'Tender tandoori chicken simmered in a rich, creamy tomato-butter sauce with a perfect balance of spices.', image: 'official-butter-chicken.jpg' },
+    { id: 'chicken-rara', cat: 'chicken', name: 'Chicken Rara', price: 19.99, desc: 'Hearty North Indian dish with succulent chicken cooked in a thick, spiced gravy with minced chicken for extra depth.', image: 'official-curry.jpg' },
     { id: 'chicken-salan', cat: 'chicken', name: 'Chicken Salan', price: 19.99, desc: 'Flavourful Hyderabadi-style chicken curry with a tangy, nutty gravy made with tamarind, coconut and peanuts.', image: 'official-curry.jpg' },
     { id: 'chicken-korma', cat: 'chicken', name: 'Chicken Korma', price: 19.99, desc: 'Royal Mughlai dish with chicken slow-cooked in a creamy, fragrant sauce made of cashews, yogurt and aromatic spices.', image: 'korma.jpg' },
     { id: 'murg-musallam', cat: 'chicken', name: 'Murg Musallam', price: 24, desc: 'Half chicken marinated in a rich blend of yogurt, nuts and saffron, then slow-cooked to perfection.', image: 'official-tandoori-platter.jpg' },
-    { id: 'chicken-tikka-masala', cat: 'chicken', name: 'Chicken Tikka Masala', price: 19.99, desc: 'Boneless chicken cooked and simmered in a rich, creamy tomato-based sauce flavoured with garam masala.', image: 'official-butter-chicken.jpg' },
+    { id: 'chicken-tikka-masala', cat: 'chicken', name: 'Chicken Tikka Masala', price: 19.99, desc: 'Boneless chicken cooked and simmered in a rich, creamy tomato-based sauce flavoured with garam masala.', image: 'official-curry.jpg' },
 
-    { id: 'peshawari-lamb-chop-masala', cat: 'lamb', name: 'Peshawari Lamb Chop Masala', price: 26, desc: 'Smoky tandoori lamb chops slow-cooked in a robust, spiced tomato-based masala with a hint of cream.', image: 'lamb-masala.jpg' },
-    { id: 'nalli-nihari', cat: 'lamb', name: 'Nalli Nihari', price: 26, desc: 'A slow-cooked mutton stew with bone marrow, infused with aromatic spices, creating a rich and deeply flavourful dish.', image: 'lamb-masala.jpg' },
+    { id: 'peshawari-lamb-chop-masala', cat: 'lamb', name: 'Peshawari Lamb Chop Masala', price: 26, desc: 'Smoky tandoori lamb chops slow-cooked in a robust, spiced tomato-based masala with a hint of cream.', image: 'lamb-chops.jpg' },
+    { id: 'nalli-nihari', cat: 'lamb', name: 'Nalli Nihari', price: 26, desc: 'A slow-cooked mutton stew with bone marrow, infused with aromatic spices, creating a rich and deeply flavourful dish.', image: 'placeholder-stew.jpg' },
     { id: 'mutton-bhuna', cat: 'lamb', name: 'Mutton Bhuna', price: 21.99, desc: 'Tender mutton pieces cooked with caramelised onions, tomatoes and whole spices for a thick, intense masala.', image: 'lamb-masala.jpg', options: [{ label: 'Lamb', price: 21.99 }, { label: 'Goat', price: 21.99 }] },
     { id: 'mutton-korma', cat: 'lamb', name: 'Mutton Korma', price: 21.99, desc: 'Nawabi delicacy with mutton braised in a velvety gravy of yogurt, nuts and saffron, full of royal flavours.', image: 'korma.jpg', options: [{ label: 'Lamb', price: 21.99 }, { label: 'Goat', price: 21.99 }] },
     { id: 'lamb-saag', cat: 'lamb', name: 'Lamb Saag', price: 21.99, desc: 'Lamb simmered in a vibrant spinach sauce infused with ginger, garlic, onions and warm spices.', image: 'palak-paneer.jpg' },
     { id: 'crispy-ginger-lamb', cat: 'lamb', name: 'Crispy Ginger Lamb with Brown Rice', price: 26, desc: 'Tender slices of lamb sautéed with fresh ginger, onion, garlic and bell peppers, tossed in a sweet and tangy spiced sauce.', image: 'lamb-masala.jpg' },
     { id: 'lamb-tikka-masala', cat: 'lamb', name: 'Lamb Tikka Masala', price: 22.99, desc: 'Lamb cooked with bell pepper and Indian spices.', image: 'lamb-masala.jpg' },
-    { id: 'sikandari-raan', cat: 'lamb', name: 'Sikandari Raan', price: 90.99, desc: 'A historical dish from India inspired by Alexander the Great’s visit — a tender lamb leg marinated in a blend of spices and slow-cooked to perfection. Please order one day earlier.', image: 'lamb-chops.jpg' },
+    { id: 'sikandari-raan', cat: 'lamb', name: 'Sikandari Raan', price: 90.99, desc: 'A historical dish from India inspired by Alexander the Great’s visit — a tender lamb leg marinated in a blend of spices and slow-cooked to perfection. Please order one day earlier.', image: 'placeholder-lamb.jpg' },
 
     { id: 'dal-bukhara', cat: 'vegetables', name: 'Dal Bukhara', price: 18, desc: 'Slow-cooked black lentils simmered overnight in a rich, buttery tomato gravy for a velvety texture and deep flavour.', image: 'dal-makhani.jpg' },
-    { id: 'barwan-mirch-ka-salan', cat: 'vegetables', name: 'Barwan Mirch Ka Salan', price: 19, desc: 'Stuffed peppers cooked in a tangy, nutty Hyderabadi-style curry with peanuts, sesame and tamarind.', image: 'official-curry.jpg' },
-    { id: 'jackfruit-salan', cat: 'vegetables', name: 'Jackfruit Salan', price: 20, desc: 'Tender jackfruit chunks cooked in a spicy, tangy gravy with tamarind, coconut and aromatic spices.', image: 'official-curry.jpg' },
+    { id: 'barwan-mirch-ka-salan', cat: 'vegetables', name: 'Barwan Mirch Ka Salan', price: 19, desc: 'Stuffed peppers cooked in a tangy, nutty Hyderabadi-style curry with peanuts, sesame and tamarind.', image: 'placeholder-vegetable-2.jpg' },
+    { id: 'jackfruit-salan', cat: 'vegetables', name: 'Jackfruit Salan', price: 20, desc: 'Tender jackfruit chunks cooked in a spicy, tangy gravy with tamarind, coconut and aromatic spices.', image: 'placeholder-vegetable.jpg' },
     { id: 'bhindi-do-pyaza', cat: 'vegetables', name: 'Bhindi Do Pyaza', price: 18, desc: 'Stir-fried okra with caramelised onions, tomatoes and whole spices, creating a flavourful and slightly crispy texture.', image: 'official-okra.jpg' },
-    { id: 'tawa-sabzi', cat: 'vegetables', name: 'Tawa Sabzi', price: 18, desc: 'A medley of seasonal vegetables tossed in aromatic spices and cooked on a flat griddle for a smoky, rich flavour.', image: 'veg-thali.jpg' },
-    { id: 'aloo-gobi', cat: 'vegetables', name: 'Aloo Gobi', price: 18, desc: 'A classic North Indian dish with potatoes and cauliflower stir-fried with turmeric, cumin and garam masala.', image: 'veg-thali.jpg' },
+    { id: 'tawa-sabzi', cat: 'vegetables', name: 'Tawa Sabzi', price: 18, desc: 'A medley of seasonal vegetables tossed in aromatic spices and cooked on a flat griddle for a smoky, rich flavour.', image: 'placeholder-vegetable-3.jpg' },
+    { id: 'aloo-gobi', cat: 'vegetables', name: 'Aloo Gobi', price: 18, desc: 'A classic North Indian dish with potatoes and cauliflower stir-fried with turmeric, cumin and garam masala.', image: 'placeholder-vegetable-4.jpg' },
 
     { id: 'paneer-makhani', cat: 'paneer', name: 'Paneer Makhani', price: 18.99, desc: 'Soft paneer cubes simmered in a creamy, buttery tomato sauce with a hint of sweetness and mild spices.', image: 'paneer-masala.jpg' },
     { id: 'paneer-lababdar', cat: 'paneer', name: 'Paneer Lababdar', price: 18.99, desc: 'A rich and flavourful paneer dish cooked in a spiced tomato and cashew gravy with a touch of cream.', image: 'paneer-masala.jpg' },
-    { id: 'khadi-paneer', cat: 'paneer', name: 'Khadi Paneer', price: 18.99, desc: 'Paneer cooked with double the onions, blended with tomatoes and whole spices for a sweet and tangy taste.', image: 'paneer-masala.jpg' },
+    { id: 'khadi-paneer', cat: 'paneer', name: 'Khadi Paneer', price: 18.99, desc: 'Paneer cooked with double the onions, blended with tomatoes and whole spices for a sweet and tangy taste.', image: 'placeholder-paneer.jpg' },
     { id: 'palak-paneer', cat: 'paneer', name: 'Palak Paneer', price: 18.99, desc: 'Creamy spinach purée cooked with soft paneer cubes and mild spices for a nutritious and flavourful dish.', image: 'palak-paneer.jpg' },
     { id: 'shahi-paneer', cat: 'paneer', name: 'Shahi Paneer', price: 18.99, desc: 'A royal Mughlai dish with paneer in a silky, saffron-infused cashew and cream gravy, mildly sweet and aromatic.', image: 'paneer-masala.jpg' },
 
-    { id: 'chicken-biryani', cat: 'biryani', name: 'Chicken Biryani', price: 21.99, desc: 'Fragrant basmati rice layered with tender, spiced chicken, caramelised onions and aromatic whole spices, slow-cooked to perfection.', image: 'dish-biryani.jpg' },
-    { id: 'mutton-biryani', cat: 'biryani', name: 'Mutton Biryani', price: 22.99, desc: 'Juicy, slow-cooked mutton infused with saffron, yogurt and rich spices, layered with fragrant basmati rice and sealed for deep flavour.', image: 'dish-biryani.jpg' },
-    { id: 'jackfruit-biryani', cat: 'biryani', name: 'Jackfruit Biryani', price: 20.99, desc: 'A vegetarian delight with tender jackfruit pieces marinated in spices, layered with aromatic basmati rice and cooked dum-style.', image: 'official-biryani-alt.jpg' },
-    { id: 'prawns-biryani', cat: 'biryani', name: 'Prawns Biryani', price: 23.99, desc: 'Succulent prawns cooked in a spiced, fragrant gravy, layered with saffron-infused rice and slow-cooked for a burst of coastal flavours.', image: 'official-biryani.jpg' },
+    { id: 'chicken-biryani', cat: 'biryani', name: 'Chicken Biryani', price: 21.99, desc: 'Fragrant basmati rice layered with tender, spiced chicken, caramelised onions and aromatic whole spices, slow-cooked to perfection.', image: 'official-biryani.jpg' },
+    { id: 'mutton-biryani', cat: 'biryani', name: 'Mutton Biryani', price: 22.99, desc: 'Juicy, slow-cooked mutton infused with saffron, yogurt and rich spices, layered with fragrant basmati rice and sealed for deep flavour.', image: 'official-biryani-alt.jpg' },
+    { id: 'jackfruit-biryani', cat: 'biryani', name: 'Jackfruit Biryani', price: 20.99, desc: 'A vegetarian delight with tender jackfruit pieces marinated in spices, layered with aromatic basmati rice and cooked dum-style.', image: 'official-biryani.jpg' },
+    { id: 'prawns-biryani', cat: 'biryani', name: 'Prawns Biryani', price: 23.99, desc: 'Succulent prawns cooked in a spiced, fragrant gravy, layered with saffron-infused rice and slow-cooked for a burst of coastal flavours.', image: 'official-biryani-alt.jpg' },
     { id: 'steamed-rice', cat: 'biryani', name: 'Steamed Rice', price: 6, desc: 'Long grain basmati steamed to perfection.', image: 'steamed-rice.jpg' },
     { id: 'brown-rice', cat: 'biryani', name: 'Brown Rice', price: 10, desc: '', image: 'brown-rice.jpg' },
 
@@ -141,15 +141,15 @@
     { id: 'pudina-naan', cat: 'bread', name: 'Pudina Naan', price: 4, desc: 'Soft naan infused with fresh mint, adding a refreshing and fragrant twist.', image: 'naan.jpg' },
     { id: 'tandoori-roti', cat: 'bread', name: 'Tandoori Roti', price: 3, desc: 'Whole wheat unleavened flatbread cooked in a tandoor, slightly crisp and earthy in flavour.', image: 'naan.jpg' },
     { id: 'triangle-butter-paratha', cat: 'bread', name: 'Triangle Butter Paratha (2 pcs)', price: 10, desc: 'A multi-layered, crispy and buttery paratha folded into a triangle for extra flakiness and rich texture.', image: 'official-paratha.jpg' },
-    { id: 'butter-naan', cat: 'bread', name: 'Butter Naan', price: 4, desc: '', image: 'official-naan.jpg' },
-    { id: 'lachha-paratha', cat: 'bread', name: 'Lachha Paratha', price: 4, desc: '', image: 'official-paratha.jpg' },
+    { id: 'butter-naan', cat: 'bread', name: 'Butter Naan', price: 4, desc: '', image: 'naan.jpg' },
+    { id: 'lachha-paratha', cat: 'bread', name: 'Lachha Paratha', price: 4, desc: '', image: 'official-naan.jpg' },
     { id: 'chilli-lachha-paratha', cat: 'bread', name: 'Chilli Lachha Paratha', price: 4, desc: '', image: 'official-paratha.jpg' },
-    { id: 'naan', cat: 'bread', name: 'Naan', price: 3, desc: '', image: 'official-naan.jpg' },
-    { id: 'garlic-naan', cat: 'bread', name: 'Garlic Naan', price: 4, desc: '', image: 'official-naan.jpg' },
+    { id: 'naan', cat: 'bread', name: 'Naan', price: 3, desc: '', image: 'naan.jpg' },
+    { id: 'garlic-naan', cat: 'bread', name: 'Garlic Naan', price: 4, desc: '', image: 'naan.jpg' },
     { id: 'tandoori-butter-roti', cat: 'bread', name: 'Tandoori Butter Roti', price: 3.5, desc: '', image: 'naan.jpg' },
 
     { id: 'grilled-salmon', cat: 'seafood', name: 'Grilled Salmon with Lemon (6oz) Butter Sauce', price: 26, desc: 'Grilled salmon with lemon butter sauce, served with brown rice.', image: 'grilled-salmon.jpg' },
-    { id: 'malvani-fish-curry', cat: 'seafood', name: 'Malvani Fish Curry', price: 28, desc: 'Coastal fish curry served with brown rice.', image: 'official-curry.jpg', options: [{ label: 'Halibut', price: 28 }, { label: 'Basa', price: 19 }] },
+    { id: 'malvani-fish-curry', cat: 'seafood', name: 'Malvani Fish Curry', price: 28, desc: 'Coastal fish curry served with brown rice.', image: 'placeholder-seafood.jpg', options: [{ label: 'Halibut', price: 28 }, { label: 'Basa', price: 19 }] },
     { id: 'fish-tikka', cat: 'seafood', name: 'Fish Tikka', price: 18, desc: 'Basa fish marinated in Indian spices and cooked in the clay oven.', image: 'fish-tikka.jpg' },
     { id: 'jumbo-crispy-prawn', cat: 'seafood', name: 'Jumbo Crispy Prawn (8 pcs)', price: 26, desc: 'Large prawns coated in a spiced batter, deep-fried until golden and crispy, served with a zesty dip.', image: 'prawn-fry.jpg' },
     { id: 'prawns-coconut-curry', cat: 'seafood', name: 'Prawns Coconut Curry', price: 24, desc: 'Goan-style prawn curry with coconut milk, made with king prawns.', image: 'prawn-curry.jpg' },
@@ -163,7 +163,7 @@
     { id: 'lunch-non-veg-thali', cat: 'lunch', name: 'Lunch Non Veg Thali', price: 20, desc: 'Two chef special curries, two pieces of tandoori chicken, onion salad, raita, papad, pulao rice, naan and dessert.', image: 'thali.jpg' },
     { id: 'mahabali-veg-thali', cat: 'lunch', name: 'Mahabali Special Veg Thali', price: 22, desc: 'Three Mahabali special curries, one signature dish, vegetable pakora, naan, rice and dessert.', image: 'official-thali.jpg' },
     { id: 'mahabali-non-veg-thali', cat: 'lunch', name: 'Mahabali Special Non Veg Thali', price: 23, desc: 'Three Mahabali special curries, one signature dish, two pieces of tandoori chicken, naan, rice and dessert.', image: 'official-thali-alt.jpg' },
-    { id: 'tawa-aloo-paratha', cat: 'lunch', name: 'Tawa Aloo Paratha', price: 16, desc: 'A combination of two parathas served with curd and butter.', image: 'dish-paratha.jpg' }
+    { id: 'tawa-aloo-paratha', cat: 'lunch', name: 'Tawa Aloo Paratha', price: 16, desc: 'A combination of two parathas served with curd and butter.', image: 'official-paratha.jpg' }
   ];
 
   var officialOrderUrl = 'https://app.heyeats.shop/store/curry-n-grill-east-indian-bistro-ltd/shop/';
@@ -184,6 +184,7 @@
   var itemModalContent = document.getElementById('item-modal-content');
   var toast = document.getElementById('toast');
   var toastTimer = null;
+  var serviceNoteTimer = null;
   var cart = loadCart();
   var service = loadService();
   var menuView = loadMenuView();
@@ -250,13 +251,26 @@
   }
 
   function applyMenuView(value) {
-    menuView = value === 'visual' ? 'visual' : 'compact';
+    var next = value === 'visual' ? 'visual' : 'compact';
+    var changed = menuView !== next;
+    menuView = next;
     document.body.dataset.menuView = menuView;
     document.querySelectorAll('[data-menu-view-btn]').forEach(function (button) {
       var active = button.getAttribute('data-menu-view-btn') === menuView;
       button.classList.toggle('is-active', active);
       button.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
+    var viewGroup = document.querySelector('.menu-view');
+    if (viewGroup) viewGroup.setAttribute('data-active', menuView);
+    if (changed) {
+      var sections = document.getElementById('menu-sections');
+      if (sections) {
+        sections.classList.add('is-switching');
+        window.setTimeout(function () {
+          sections.classList.remove('is-switching');
+        }, 230);
+      }
+    }
     try { sessionStorage.setItem(menuViewKey, menuView); } catch (error) { }
   }
 
@@ -445,7 +459,8 @@
     cartFoot.innerHTML = '<div class="cart-summary">' +
       '<div class="cart-service">' +
       '<span class="cart-service__label">Order type</span>' +
-      '<div class="service-toggle service-toggle--compact" role="group" aria-label="Order type">' +
+      '<div class="service-toggle service-toggle--compact" role="group" aria-label="Order type" data-active="' + service + '">' +
+      '<span class="service-toggle__indicator" aria-hidden="true"></span>' +
       '<button type="button" class="service-toggle__btn' + (service === 'pickup' ? ' is-active' : '') + '" data-service="pickup" aria-pressed="' + (service === 'pickup' ? 'true' : 'false') + '">Pickup</button>' +
       '<button type="button" class="service-toggle__btn' + (service === 'delivery' ? ' is-active' : '') + '" data-service="delivery" aria-pressed="' + (service === 'delivery' ? 'true' : 'false') + '">Delivery</button>' +
       '</div>' +
@@ -779,11 +794,16 @@
 
   function updateServiceNote() {
     if (!serviceNote) return;
-    if (service === 'delivery') {
-      serviceNote.innerHTML = '<strong>Delivery</strong> · Delivered by our ordering partner. Fees, minimums and delivery area are confirmed on HeyEats.';
-    } else {
-      serviceNote.innerHTML = '<strong>Pickup</strong> · Ready in 20–30 minutes at 2666 Granville St.';
-    }
+    var text = service === 'delivery'
+      ? '<strong>Delivery</strong> · Delivered by our ordering partner. Fees, minimums and delivery area are confirmed on HeyEats.'
+      : '<strong>Pickup</strong> · Ready in 20–30 minutes at 2666 Granville St.';
+    if (serviceNote.innerHTML === text) return;
+    window.clearTimeout(serviceNoteTimer);
+    serviceNote.style.opacity = '0';
+    serviceNoteTimer = window.setTimeout(function () {
+      serviceNote.innerHTML = text;
+      serviceNote.style.opacity = '1';
+    }, 120);
   }
 
   function syncServiceButtons() {
@@ -791,6 +811,9 @@
       var isActive = button.getAttribute('data-service') === service;
       button.classList.toggle('is-active', isActive);
       button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    });
+    document.querySelectorAll('.service-toggle').forEach(function (toggle) {
+      toggle.setAttribute('data-active', service);
     });
     updateServiceNote();
   }

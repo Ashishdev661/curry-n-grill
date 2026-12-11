@@ -17,6 +17,14 @@ Plain HTML, CSS and JavaScript. No build step and no runtime dependencies. Googl
 - `assets/js/hero3d.js` — the interactive triangular mesh and layered pointer/scroll parallax used by both heroes. No 3D libraries; reduced-motion safe.
 - `home.js` / `order.js` — page-specific navigation, reveal, menu, cart and checkout behaviour.
 
+## Visual refinements
+
+- Light-theme heroes use a framed editorial image on a warm ivory background, with a defined border and shadow, while dark theme keeps the original full-bleed treatment.
+- Pickup/Delivery and Compact/Visual controls use animated segmented indicators with `aria-pressed` state and session/local persistence.
+- The “View menu” label is a non-interactive control title; only Compact and Visual are selectable.
+- Two logo assets are used: `logo-dark.png` for dark theme and `logo-light.png` for light theme. Both preserve the official wordmark composition; the light version uses dark ink and gold accents on a warm-white plate.
+- Menu photography is documented in `assets/images/IMAGE-MAP.md`. Duplicate files are retired from active use, and neutral placeholders are used only where no verified dish photograph exists.
+
 ## Local preview
 
 ```powershell
@@ -45,4 +53,4 @@ GitHub Pages publishes this repository from the root of the `main` branch. Every
 
 ## Image credits
 
-See `assets/images/CREDITS.md`. Official restaurant photography is used alongside CC0 / public-domain and attributed CC BY-SA images. The official Curry N Grill wordmark is stored at `assets/images/logo.png`.
+See `assets/images/CREDITS.md` and `assets/images/IMAGE-MAP.md`. Official restaurant photography is used alongside CC0 / public-domain and attributed CC BY-SA images. The original official wordmark is stored at `assets/images/logo.png`; theme-specific copies are `logo-dark.png` and `logo-light.png`.

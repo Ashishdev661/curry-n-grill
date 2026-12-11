@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #f3ede2;
   --bg-elevated: #faf6ee;
   --surface: #e9dfcf;
@@ -2022,10 +2022,23 @@ html:not([data-theme="dark"])::view-transition-new(root) {
   height: 54px;
 }
 
+.brand__logo--light {
+  display: none;
+}
+
+[data-theme="light"] .brand__logo--dark {
+  display: none;
+}
+
+[data-theme="light"] .brand__logo--light {
+  display: block;
+  border-radius: 2px;
+}
+
 .brand--footer .brand__logo {
   height: 60px;
-  padding: 9px 13px;
-  background: var(--deep);
+  padding: 0;
+  background: transparent;
   border-radius: 2px;
 }
 
@@ -2328,8 +2341,6 @@ html:not([data-theme="dark"])::view-transition-new(root) {
 }
 
 [data-theme="light"] .order-header .brand__logo {
-  background: var(--logo-plate);
-  padding: 6px 10px;
   border-radius: 2px;
 }
 
@@ -2360,7 +2371,7 @@ html:not([data-theme="dark"])::view-transition-new(root) {
   z-index: 1;
   overflow: hidden;
   pointer-events: none;
-  opacity: 0.7;
+  opacity: 0.55;
   mix-blend-mode: multiply;
   -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 98%);
   mask-image: linear-gradient(to bottom, #000 60%, transparent 98%);
@@ -2977,5 +2988,175 @@ body[data-menu-view="visual"] .item-card__media img {
     opacity: 1 !important;
     translate: none !important;
     animation: none !important;
+  }
+}
+
+/* ==========================================================================
+   Light-theme order hero refinement
+   ========================================================================== */
+[data-theme="light"] .order-hero {
+  background: linear-gradient(135deg, #f7f1e6 0%, #efe6d8 58%, #e9dfcf 100%);
+  border-bottom: 1px solid var(--line-strong);
+  box-shadow: 0 28px 70px -55px rgba(28, 24, 20, 0.55);
+}
+
+[data-theme="light"] .order-hero__media {
+  inset: clamp(0.75rem, 2vw, 1.5rem);
+  border-radius: clamp(0.9rem, 1.6vw, 1.4rem);
+  overflow: hidden;
+  border: 1px solid rgba(28, 24, 20, 0.16);
+  box-shadow: 0 30px 70px -40px rgba(28, 24, 20, 0.5);
+}
+
+[data-theme="light"] .order-hero__media img {
+  filter: saturate(0.94) brightness(1.03) contrast(1.02);
+}
+
+[data-theme="light"] .order-hero__scrim {
+  inset: clamp(0.75rem, 2vw, 1.5rem);
+  border-radius: clamp(0.9rem, 1.6vw, 1.4rem);
+  background:
+    linear-gradient(90deg, rgba(247, 241, 230, 0.98) 0%, rgba(247, 241, 230, 0.94) 34%, rgba(247, 241, 230, 0.44) 68%, rgba(247, 241, 230, 0.6) 100%),
+    linear-gradient(0deg, rgba(247, 241, 230, 0.94), transparent 55%);
+}
+
+[data-theme="light"] .order-hero__glow--one {
+  opacity: 0.55;
+}
+
+[data-theme="light"] .order-hero__glow--two {
+  opacity: 0.45;
+}
+
+/* ==========================================================================
+   Premium Pickup / Delivery segmented control
+   ========================================================================== */
+.service-toggle {
+  position: relative;
+  gap: 0;
+  overflow: hidden;
+}
+
+.service-toggle__indicator {
+  position: absolute;
+  top: 0.25rem;
+  bottom: 0.25rem;
+  left: 0.25rem;
+  z-index: 0;
+  width: calc(50% - 0.25rem);
+  border-radius: 1px;
+  background: var(--gold);
+  box-shadow: 0 8px 18px -12px rgba(28, 24, 20, 0.55);
+  transition: transform 0.45s var(--ease);
+  will-change: transform;
+}
+
+.service-toggle[data-active="delivery"] .service-toggle__indicator {
+  transform: translateX(100%);
+}
+
+.service-toggle__btn {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  color: var(--hero-ink-muted);
+  transition: color 0.3s ease;
+}
+
+.service-toggle__btn.is-active {
+  background: transparent !important;
+  color: var(--on-gold);
+}
+
+.service-toggle--compact .service-toggle__btn {
+  color: var(--muted);
+}
+
+.service-toggle--compact .service-toggle__btn.is-active {
+  color: var(--on-gold);
+}
+
+.order-hero__service-note {
+  min-height: 2.7em;
+  transition: opacity 0.2s ease;
+}
+
+.cart-summary__note {
+  transition: opacity 0.2s ease;
+}
+
+/* ==========================================================================
+   View menu selector — label + animated segmented control
+   ========================================================================== */
+.menu-view-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.menu-view__title {
+  color: var(--muted);
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.menu-view {
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  overflow: hidden;
+}
+
+.menu-view__indicator {
+  position: absolute;
+  top: 0.25rem;
+  bottom: 0.25rem;
+  left: 0.25rem;
+  z-index: 0;
+  width: calc(50% - 0.25rem);
+  border-radius: 1px;
+  background: var(--gold);
+  box-shadow: 0 8px 18px -12px rgba(28, 24, 20, 0.55);
+  transition: transform 0.45s var(--ease);
+  will-change: transform;
+}
+
+.menu-view[data-active="visual"] .menu-view__indicator {
+  transform: translateX(100%);
+}
+
+.menu-view__btn {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  color: var(--muted);
+  transition: color 0.3s ease;
+}
+
+.menu-view__btn.is-active {
+  background: transparent !important;
+  color: var(--on-gold);
+}
+
+.menu-sections {
+  transition: opacity 0.22s ease, transform 0.22s var(--ease);
+}
+
+.menu-sections.is-switching {
+  opacity: 0.35;
+  transform: translateY(6px);
+}
+
+@media (max-width: 760px) {
+  .menu-view-block {
+    width: 100%;
+  }
+
+  .menu-view {
+    width: 100%;
   }
 }

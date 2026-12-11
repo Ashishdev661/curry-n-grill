@@ -39,3 +39,13 @@ The following photographs were added to the project from public-domain, CC0 or a
 | `prawn-fry.jpg` | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:South_Indian_prawn_fry.jpg) | CC BY-SA 4.0 |
 
 The remaining images (`hero-thali.jpg`, `chef.jpg`, `bar.jpg`, `cocktail.jpg`, `cta.jpg`, `spices.jpg`, `gallery-2.jpg`, `gallery-3.jpg`, `dish-*.jpg`) were already part of the Curry N Grill project and are retained as original restaurant assets.
+
+## Logo variants
+
+- logo.png — original official Curry N Grill wordmark, retained unchanged.
+- logo-dark.png — copy of the original for dark-theme surfaces.
+- logo-light.png — the same official wordmark composition on a warm-white plate, with dark ink lettering and gold accents for light-theme surfaces.
+
+## Placeholder imagery
+
+placeholder-*.jpg files are neutral editorial placeholders generated for dishes where no verified photograph exists. They are not photographs of specific dishes and are documented in IMAGE-MAP.md.

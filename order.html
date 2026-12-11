@@ -57,7 +57,9 @@
   <header class="order-header" id="order-header">
     <div class="order-header__inner">
       <a class="brand" href="index.html" aria-label="Curry N Grill — home">
-        <img class="brand__logo" src="assets/images/logo.png" alt="Curry N Grill — East Indian Bistro"
+        <img class="brand__logo brand__logo--dark" src="assets/images/logo-dark.png" alt="Curry N Grill — East Indian Bistro"
+          width="270" height="104">
+        <img class="brand__logo brand__logo--light" src="assets/images/logo-light.png" alt="Curry N Grill — East Indian Bistro"
           width="270" height="104">
       </a>
 
@@ -130,7 +132,8 @@
               <p>2666 Granville St, Vancouver, BC V6H 3H8</p>
             </div>
 
-            <div class="service-toggle" role="group" aria-label="Order type">
+            <div class="service-toggle" role="group" aria-label="Order type" data-active="pickup">
+              <span class="service-toggle__indicator" aria-hidden="true"></span>
               <button type="button" class="service-toggle__btn is-active" data-service="pickup"
                 aria-pressed="true">Pickup</button>
               <button type="button" class="service-toggle__btn" data-service="delivery"
@@ -189,12 +192,15 @@
             <button class="menu-search__clear" type="button" data-clear-search hidden
               aria-label="Clear search">Clear</button>
           </label>
-          <div class="menu-view" role="group" aria-label="Menu view">
-            <span class="menu-view__label">View</span>
-            <button class="menu-view__btn is-active" type="button" data-menu-view-btn="compact"
-              aria-pressed="true">Compact</button>
-            <button class="menu-view__btn" type="button" data-menu-view-btn="visual"
-              aria-pressed="false">Visual</button>
+          <div class="menu-view-block">
+            <p class="menu-view__title" id="menu-view-title">View menu</p>
+            <div class="menu-view" role="group" aria-labelledby="menu-view-title" data-active="compact">
+              <span class="menu-view__indicator" aria-hidden="true"></span>
+              <button class="menu-view__btn is-active" type="button" data-menu-view-btn="compact"
+                aria-pressed="true">Compact</button>
+              <button class="menu-view__btn" type="button" data-menu-view-btn="visual"
+                aria-pressed="false">Visual</button>
+            </div>
           </div>
           <p class="menu-search__status" data-search-status aria-live="polite"></p>
         </div>
@@ -214,7 +220,9 @@
   <footer class="order-footer">
     <div class="shell order-footer__inner">
       <a class="brand brand--footer" href="index.html" aria-label="Curry N Grill — home">
-        <img class="brand__logo" src="assets/images/logo.png" alt="Curry N Grill — East Indian Bistro"
+        <img class="brand__logo brand__logo--dark" src="assets/images/logo-dark.png" alt="Curry N Grill — East Indian Bistro"
+          width="270" height="104">
+        <img class="brand__logo brand__logo--light" src="assets/images/logo-light.png" alt="Curry N Grill — East Indian Bistro"
           width="270" height="104">
       </a>
       <p>2666 Granville St, Vancouver, BC · <a href="tel:+16045698191">+1 604-569-8191</a></p>

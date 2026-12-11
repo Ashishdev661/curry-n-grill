@@ -111,8 +111,10 @@
 
     function paint(boost) {
       var dark = document.documentElement.dataset.theme === 'dark';
-      var ink = dark ? '224,189,124' : '138,100,47';
-      var baseAlpha = dark ? 0.24 : 0.2;
+      // Dark theme keeps the warm gold wireframe. Light theme uses the
+      // restaurant ink colour so the mesh reads clearly on cream/ivory.
+      var ink = dark ? '224,189,124' : '75,66,56';
+      var baseAlpha = dark ? 0.24 : 0.18;
       ctx.clearRect(0, 0, width, height);
 
       ctx.beginPath();

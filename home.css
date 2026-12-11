@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #f3ede2;
   --bg-elevated: #faf6ee;
   --surface: #e9dfcf;
@@ -2692,14 +2692,27 @@ html:not([data-theme="dark"])::view-transition-new(root) {
   height: 60px;
 }
 
+.brand__logo--light {
+  display: none;
+}
+
+[data-theme="light"] .brand__logo--dark {
+  display: none;
+}
+
+[data-theme="light"] .brand__logo--light {
+  display: block;
+  border-radius: 2px;
+}
+
 .brand--mobile .brand__logo {
   height: 46px;
 }
 
 .brand--footer .brand__logo {
   height: 64px;
-  padding: 10px 14px;
-  background: var(--deep);
+  padding: 0;
+  background: transparent;
   border-radius: 2px;
 }
 
@@ -2876,8 +2889,6 @@ html:not([data-theme="dark"])::view-transition-new(root) {
 [data-theme="light"] .site-header .brand__logo,
 [data-theme="light"] .order-header .brand__logo,
 [data-theme="light"] .mobile-menu__panel .brand__logo {
-  background: var(--logo-plate);
-  padding: 6px 10px;
   border-radius: 2px;
 }
 
@@ -2951,7 +2962,7 @@ html:not([data-theme="dark"])::view-transition-new(root) {
   z-index: 1;
   overflow: hidden;
   pointer-events: none;
-  opacity: 0.7;
+  opacity: 0.55;
   mix-blend-mode: multiply;
   -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 98%);
   mask-image: linear-gradient(to bottom, #000 62%, transparent 98%);
@@ -3591,4 +3602,47 @@ html:not([data-theme="dark"])::view-transition-new(root) {
     scale: none !important;
     animation: none !important;
   }
+}
+
+/* ==========================================================================
+   Light-theme hero refinement
+   A framed editorial image on warm ivory, with a defined edge and shadow.
+   Dark theme keeps the original full-bleed treatment.
+   ========================================================================== */
+[data-theme="light"] .hero {
+  background: linear-gradient(135deg, #f7f1e6 0%, #efe6d8 58%, #e9dfcf 100%);
+  border-bottom: 1px solid var(--line-strong);
+  box-shadow: 0 28px 70px -55px rgba(28, 24, 20, 0.55);
+}
+
+[data-theme="light"] .hero__media {
+  inset: clamp(0.75rem, 2vw, 1.5rem);
+  border-radius: clamp(0.9rem, 1.6vw, 1.4rem);
+  overflow: hidden;
+  border: 1px solid rgba(28, 24, 20, 0.16);
+  box-shadow: 0 30px 70px -40px rgba(28, 24, 20, 0.5);
+}
+
+[data-theme="light"] .hero__media img {
+  filter: saturate(0.94) brightness(1.03) contrast(1.02);
+}
+
+[data-theme="light"] .hero__scrim {
+  inset: clamp(0.75rem, 2vw, 1.5rem);
+  border-radius: clamp(0.9rem, 1.6vw, 1.4rem);
+  background:
+    linear-gradient(90deg, rgba(247, 241, 230, 0.98) 0%, rgba(247, 241, 230, 0.94) 34%, rgba(247, 241, 230, 0.44) 68%, rgba(247, 241, 230, 0.6) 100%),
+    linear-gradient(0deg, rgba(247, 241, 230, 0.94), transparent 55%);
+}
+
+[data-theme="light"] .hero__scrim::after {
+  opacity: 0.025;
+}
+
+[data-theme="light"] .hero__glow--one {
+  opacity: 0.55;
+}
+
+[data-theme="light"] .hero__glow--two {
+  opacity: 0.45;
 }
