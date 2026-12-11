@@ -1,144 +1,10 @@
 (function () {
   'use strict';
 
-  var root = document.documentElement;
-  var storageKey = 'curryngrill-theme';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   var cartKey = 'curryngrill-cart-v1';
   var serviceKey = 'curryngrill-service';
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var themeButtons = document.querySelectorAll('.theme-toggle');
-  var themeColor = document.querySelector('meta[name="theme-color"]');
-  var themeTransitioning = false;
-
-  function currentTheme() {
-    return root.dataset.theme === 'dark' ? 'dark' : 'light';
-  }
-
-  function updateThemeControls(theme) {
-    var label = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
-    themeButtons.forEach(function (button) {
-      button.setAttribute('aria-label', label);
-      button.setAttribute('title', label);
-    });
-    if (themeColor) {
-      themeColor.setAttribute('content', theme === 'dark' ? '#12100e' : '#f3ede2');
-    }
-  }
-
-  function applyTheme(theme, persist) {
-    root.dataset.theme = theme;
-    root.style.colorScheme = theme;
-    if (persist !== false) {
-      try {
-        localStorage.setItem(storageKey, theme);
-      } catch (error) { }
-    }
-    updateThemeControls(theme);
-  }
-
-  function revealRadius(x, y) {
-    return Math.hypot(
-      Math.max(x, window.innerWidth - x),
-      Math.max(y, window.innerHeight - y)
-    );
-  }
-
-  function finishThemeTransition() {
-    themeTransitioning = false;
-    themeButtons.forEach(function (button) {
-      button.removeAttribute('aria-busy');
-    });
-  }
-
-  function toggleTheme(origin) {
-    var theme = currentTheme();
-    var next = theme === 'dark' ? 'light' : 'dark';
-
-    if (!origin || !document.startViewTransition || reduceMotion.matches) {
-      applyTheme(next);
-      return;
-    }
-
-    if (themeTransitioning) return;
-
-    var expanding = theme === 'light';
-    var x = origin.x;
-    var y = origin.y;
-    var radius = revealRadius(x, y);
-
-    themeTransitioning = true;
-    themeButtons.forEach(function (button) {
-      button.setAttribute('aria-busy', 'true');
-    });
-    window.setTimeout(finishThemeTransition, 1000);
-
-    try {
-      var transition = document.startViewTransition(function () {
-        applyTheme(next);
-      });
-
-      transition.ready
-        .then(function () {
-          root.animate(
-            expanding
-              ? {
-                clipPath: [
-                  'circle(0px at ' + x + 'px ' + y + 'px)',
-                  'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)'
-                ]
-              }
-              : {
-                clipPath: [
-                  'circle(' + radius + 'px at ' + x + 'px ' + y + 'px)',
-                  'circle(0px at ' + x + 'px ' + y + 'px)'
-                ]
-              },
-            {
-              duration: 600,
-              easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
-              pseudoElement: expanding
-                ? '::view-transition-new(root)'
-                : '::view-transition-old(root)'
-            }
-          );
-        })
-        .catch(function () { });
-
-      transition.finished.then(finishThemeTransition, finishThemeTransition);
-    } catch (error) {
-      applyTheme(next);
-      finishThemeTransition();
-    }
-  }
-
-  themeButtons.forEach(function (button) {
-    button.addEventListener('click', function () {
-      var rect = button.getBoundingClientRect();
-      toggleTheme({
-        x: rect.left + rect.width / 2,
-        y: rect.top + rect.height / 2
-      });
-    });
-  });
-
-  updateThemeControls(currentTheme());
-
-  var systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
-  function onSystemThemeChange(event) {
-    var saved = null;
-    try {
-      saved = localStorage.getItem(storageKey);
-    } catch (error) { }
-    if (!saved) {
-      applyTheme(event.matches ? 'dark' : 'light', false);
-    }
-  }
-
-  if (systemTheme.addEventListener) {
-    systemTheme.addEventListener('change', onSystemThemeChange);
-  } else if (systemTheme.addListener) {
-    systemTheme.addListener(onSystemThemeChange);
-  }
+  var menuViewKey = 'curryngrill-menu-view';
 
   var header = document.getElementById('order-header');
   var scrollQueued = false;
@@ -320,6 +186,7 @@
   var toastTimer = null;
   var cart = loadCart();
   var service = loadService();
+  var menuView = loadMenuView();
   var checkoutStep = 'cart';
   var checkoutDetails = null;
   var activeItem = null;
@@ -372,6 +239,25 @@
     try {
       localStorage.setItem(serviceKey, value);
     } catch (error) { }
+  }
+
+  function loadMenuView() {
+    try {
+      return sessionStorage.getItem(menuViewKey) === 'visual' ? 'visual' : 'compact';
+    } catch (error) {
+      return 'compact';
+    }
+  }
+
+  function applyMenuView(value) {
+    menuView = value === 'visual' ? 'visual' : 'compact';
+    document.body.dataset.menuView = menuView;
+    document.querySelectorAll('[data-menu-view-btn]').forEach(function (button) {
+      var active = button.getAttribute('data-menu-view-btn') === menuView;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    try { sessionStorage.setItem(menuViewKey, menuView); } catch (error) { }
   }
 
   function cartCount() {
@@ -452,15 +338,16 @@
           descHtml +
           '<div class="item-card__bottom">' +
           '<span class="item-card__tag">' + (hasOptions ? 'Choose your option' : '') + '</span>' +
+          '<button class="item-card__details" type="button" data-details="' + item.id + '">Details</button>' +
           '<button class="item-add" type="button" data-add="' + item.id + '">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>' +
           'Add</button>' +
           '</div>' +
           '</div>' +
-          '<div class="item-card__media">' +
+          '<button class="item-card__media" type="button" data-details="' + item.id + '" aria-label="View details for ' + esc(item.name) + '">' +
           '<img src="' + itemImage(item) + '" alt="' + esc(item.name) + '" width="600" height="450" loading="lazy">' +
           (hasOptions ? '<span class="item-card__options">Options</span>' : '') +
-          '</div>' +
+          '</button>' +
           '</article>';
       }).join('');
 
@@ -1018,6 +905,7 @@
   }
 
   renderMenu();
+  applyMenuView(menuView);
   syncServiceButtons();
   renderCart();
   setupCategorySpy();
@@ -1030,6 +918,19 @@
         link.classList.remove('is-active');
       });
       categoryLink.classList.add('is-active');
+    }
+
+    var viewButton = event.target.closest('[data-menu-view-btn]');
+    if (viewButton) {
+      applyMenuView(viewButton.getAttribute('data-menu-view-btn'));
+      return;
+    }
+
+    var detailsButton = event.target.closest('[data-details]');
+    if (detailsButton) {
+      var detailItem = itemById(detailsButton.getAttribute('data-details'));
+      if (detailItem) openItemModal(detailItem);
+      return;
     }
 
     var addButton = event.target.closest('[data-add]');

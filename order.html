@@ -100,38 +100,57 @@
   </header>
 
   <main id="menu">
-    <section class="order-hero">
+    <section class="order-hero" data-hero-tilt>
       <div class="order-hero__media" aria-hidden="true">
         <img src="assets/images/spices.jpg" alt="" width="1200" height="675" fetchpriority="high">
       </div>
       <div class="order-hero__scrim" aria-hidden="true"></div>
+      <div class="order-hero__mesh" data-hero-mesh aria-hidden="true"><canvas></canvas></div>
+      <div class="order-hero__glow order-hero__glow--one" aria-hidden="true"></div>
+      <div class="order-hero__glow order-hero__glow--two" aria-hidden="true"></div>
 
       <div class="shell order-hero__inner">
-        <div class="order-hero__copy">
-          <p class="eyebrow">Order online</p>
-          <h1>Build your <em>order.</em></h1>
-          <p>Pickup and delivery from our kitchen on Granville Street. Browse the full menu, choose your favourites,
-            and complete your order with our ordering partner.</p>
-        </div>
-
-        <div class="order-hero__panel">
-          <div class="order-hero__place">
-            <span class="order-hero__status"><i></i>Open 7 days · until late</span>
-            <strong>Curry N Grill · Granville</strong>
-            <p>2666 Granville St, Vancouver, BC V6H 3H8</p>
+        <div class="order-hero__stage">
+          <div class="order-hero__copy">
+            <p class="eyebrow">Order online</p>
+            <h1>Build your <em>order.</em></h1>
+            <p>Pickup and delivery from our kitchen on Granville Street. Browse the full menu, choose your favourites,
+              and complete your order with our ordering partner.</p>
+            <div class="order-hero__stats" aria-label="Menu at a glance">
+              <span><strong>71</strong> dishes</span>
+              <span><strong>11</strong> categories</span>
+              <span><strong>Pickup</strong> &amp; delivery</span>
+            </div>
           </div>
 
-          <div class="service-toggle" role="group" aria-label="Order type">
-            <button type="button" class="service-toggle__btn is-active" data-service="pickup"
-              aria-pressed="true">Pickup</button>
-            <button type="button" class="service-toggle__btn" data-service="delivery"
-              aria-pressed="false">Delivery</button>
+          <div class="order-hero__panel">
+            <div class="order-hero__place">
+              <span class="order-hero__status"><i></i>Open 7 days · until late</span>
+              <strong>Curry N Grill · Granville</strong>
+              <p>2666 Granville St, Vancouver, BC V6H 3H8</p>
+            </div>
+
+            <div class="service-toggle" role="group" aria-label="Order type">
+              <button type="button" class="service-toggle__btn is-active" data-service="pickup"
+                aria-pressed="true">Pickup</button>
+              <button type="button" class="service-toggle__btn" data-service="delivery"
+                aria-pressed="false">Delivery</button>
+            </div>
+
+            <p class="order-hero__service-note" data-service-note aria-live="polite">
+              <strong>Pickup</strong> · Ready in 20–30 minutes at 2666 Granville St.
+            </p>
+            <p class="order-hero__note">Menu preview — orders are completed securely on HeyEats.</p>
           </div>
 
-          <p class="order-hero__service-note" data-service-note aria-live="polite">
-            <strong>Pickup</strong> · Ready in 20–30 minutes at 2666 Granville St.
-          </p>
-          <p class="order-hero__note">Menu preview — orders are completed securely on HeyEats.</p>
+          <div class="order-hero__float order-hero__float--a" aria-hidden="true">
+            <span>Fresh from the tandoor</span>
+            <small>Breads baked to order</small>
+          </div>
+          <div class="order-hero__float order-hero__float--b" aria-hidden="true">
+            <span>Search the menu</span>
+            <small>Dish · ingredient · category</small>
+          </div>
         </div>
       </div>
     </section>
@@ -148,6 +167,11 @@
           <div>
             <p class="eyebrow">The full menu</p>
             <h2>Something for <em>every table.</em></h2>
+            <div class="menu-head__stats" aria-label="Menu summary">
+              <span><strong>71</strong> dishes</span>
+              <span><strong>11</strong> categories</span>
+              <span><strong>Pickup</strong> &amp; delivery</span>
+            </div>
           </div>
           <p class="menu-head__note">Prices are as listed on our restaurant menu. Taxes and any delivery fees are
             confirmed at checkout with our ordering partner.</p>
@@ -165,6 +189,13 @@
             <button class="menu-search__clear" type="button" data-clear-search hidden
               aria-label="Clear search">Clear</button>
           </label>
+          <div class="menu-view" role="group" aria-label="Menu view">
+            <span class="menu-view__label">View</span>
+            <button class="menu-view__btn is-active" type="button" data-menu-view-btn="compact"
+              aria-pressed="true">Compact</button>
+            <button class="menu-view__btn" type="button" data-menu-view-btn="visual"
+              aria-pressed="false">Visual</button>
+          </div>
           <p class="menu-search__status" data-search-status aria-live="polite"></p>
         </div>
 
@@ -235,6 +266,8 @@
     </button>
   </div>
 
+  <script src="assets/js/theme.js" defer></script>
+  <script src="assets/js/hero3d.js" defer></script>
   <script src="order.js" defer></script>
 </body>
 
